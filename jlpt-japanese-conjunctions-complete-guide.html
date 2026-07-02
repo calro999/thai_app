@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="date" content="2026/07/02">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สรุปคำเชื่อมภาษาญี่ปุ่น (Conjunctions) | วิธีใช้คำเชื่อมบอกเหตุผล ขัดแย้ง และเสริมความละเอียด | JLPT Gyaru</title>
+    <link rel="canonical" href="https://jlpt.yui-yuto.com/jlpt-japanese-conjunctions-complete-guide">
+    <link rel="icon" type="image/jpeg" href="images/icon_jlpt.webp">
+    <link rel="apple-touch-icon" href="images/icon_jlpt.webp">
+    <meta name="description" content="สรุปประเภทและวิธีใช้คำเชื่อมภาษาญี่ปุ่น (Conjunctions) อย่างละเอียด สำหรับการเขียนและสอบ JLPT N5-N3 เช่น だから (ดังนั้น), しかし (แต่), そして (และ), ところで (ว่าแต่) พร้อมตัวอย่างประโยคแปลไทยและข้อควรระวัง!">
+    <link rel="stylesheet" href="jlpt_lp.css">
+    <style>
+        .hero { background: linear-gradient(135deg, #F3E5F5 0%, #FFFDE7 100%); }
+        .custom-section { margin-bottom: 60px; padding: 25px; background: #fff; border-radius: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .word-card { background: #FFFDE7; border-left: 5px solid #AB47BC; padding: 15px; margin: 15px 0; border-radius: 0 8px 8px 0; }
+        .example-block { background: #F5F5F5; padding: 12px; border-radius: 6px; margin-top: 10px; font-family: monospace; font-size: 0.95rem; line-height: 1.5; color: #333; }
+        header { z-index: 2147483647 !important; }
+        .emphasis-box { background: #F3E5F5; border-left: 5px solid #AB47BC; padding: 15px; margin: 15px 0; border-radius: 4px; }
+        .contrast-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        .contrast-table th, .contrast-table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        .contrast-table th { background-color: #F3E5F5; color: #7B1FA2; font-weight: bold; }
+        
+        /* Teacher avatars */
+        .teachers-tip {
+            display: flex;
+            background: #F3E5F5;
+            border-left: 5px solid #AB47BC;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+            gap: 15px;
+            align-items: flex-start;
+        }
+        .teachers-tip-avatar {
+            font-size: 2.5rem;
+            background: #FFF;
+            padding: 10px;
+            border-radius: 50%;
+            border: 2px solid #AB47BC;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            flex-shrink: 0;
+        }
+        .teachers-tip-content h4 {
+            margin-top: 0;
+            color: #7B1FA2;
+            font-size: 1.15rem;
+            margin-bottom: 5px;
+        }
+        .teachers-tip-content p {
+            margin: 0;
+            font-size: 1rem;
+            color: #4a148c;
+            line-height: 1.6;
+        }
+
+        /* Vocab cards */
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .vocab-card {
+            background-color: #FFF;
+            border: 1px solid #AB47BC;
+            border-radius: 16px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+        }
+        .vocab-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(171, 71, 188, 0.2);
+            border-color: #AB47BC;
+        }
+        .vocab-word-jp {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .vocab-word-kana {
+            font-size: 0.95rem;
+            color: #7B1FA2;
+            margin-bottom: 15px;
+        }
+        .vocab-word-th {
+            font-size: 1.05rem;
+            color: #333;
+            margin-bottom: 15px;
+            border-left: 3px solid #AB47BC;
+            padding-left: 10px;
+        }
+        .tts-btn {
+            background: #AB47BC;
+            border: 1px solid #E1BEE7;
+            color: #fff;
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            align-self: flex-start;
+            transition: 0.2s;
+        }
+        .tts-btn:hover {
+            background: #7B1FA2;
+        }
+
+        /* Quiz Box */
+        .quiz-container {
+            background: #ECEFF1;
+            border: 2px solid #B0BEC5;
+            border-radius: 16px;
+            padding: 25px;
+            margin: 35px 0;
+        }
+        .quiz-title {
+            color: #37474F;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .quiz-question {
+            background: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border-left: 4px solid #78909C;
+        }
+        .quiz-q-text {
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .quiz-options {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+        .quiz-opt {
+            background: #f5f5f5;
+            border: 1px solid #e0e0e0;
+            padding: 10px 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 0.95rem;
+            text-align: left;
+        }
+        .quiz-opt:hover {
+            background: #eeeeee;
+            border-color: #bdbdbd;
+        }
+        .quiz-explanation {
+            margin-top: 10px;
+            padding: 10px;
+            background: #eceff1;
+            border: 1px dashed #b0bec5;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            color: #37474f;
+            display: none;
+        }
+
+        /* FAQ block */
+        .faq-card {
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .faq-question {
+            font-weight: bold;
+            color: #1E293B;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+        .faq-answer {
+            color: #475569;
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        /* Page Nav */
+        .page-nav {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .nav-btn {
+            flex: 1;
+            min-width: 150px;
+            text-align: center;
+            background: #FFF;
+            border: 2px solid #E2E8F0;
+            color: #475569;
+            padding: 12px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+        .nav-btn:hover {
+            border-color: #AB47BC;
+            color: #AB47BC;
+            background: #F3E5F5;
+        }
+
+        @media (max-width: 768px) {
+            .vocab-grid {
+                grid-template-columns: 1fr;
+            }
+            .teachers-tip {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+        }
+    </style>
+    
+    <script>
+        function playTTS(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const msg = new SpeechSynthesisUtterance(text);
+                msg.lang = 'ja-JP';
+                msg.rate = 0.82;
+                window.speechSynthesis.speak(msg);
+            }
+        }
+
+        function toggleExplanation(id) {
+            const exp = document.getElementById(id);
+            if (exp.style.display === 'none' || exp.style.display === '') {
+                exp.style.display = 'block';
+            } else {
+                exp.style.display = 'none';
+            }
+        }
+    </script>
+    <link href="/manifest.json" rel="manifest"/>
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "สรุปคำเชื่อมภาษาญี่ปุ่น (Conjunctions) | วิธีใช้คำเชื่อมบอกเหตุผล ขัดแย้ง และเสริมความละเอียด",
+      "description": "เจาะลึกประเภทและวิธีการเลือกใช้คำเชื่อมภาษาญี่ปุ่น (Conjunctions) สำหรับการเขียนและการทำข้อสอบอ่าน Dokkai ในระดับ JLPT N5-N3 ได้ง่ายๆ",
+      "url": "https://jlpt.yui-yuto.com/jlpt-japanese-conjunctions-complete-guide",
+      "datePublished": "2026-07-02",
+      "dateModified": "2026-07-02",
+      "author": {
+        "@type": "Organization",
+        "name": "YUI & YUTO เซนเซ",
+        "url": "https://jlpt.yui-yuto.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "YUI & YUTO เซนเซ",
+        "url": "https://jlpt.yui-yuto.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jlpt.yui-yuto.com/images/icon_jlpt.webp"
+        }
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://jlpt.yui-yuto.com/images/ogp_jlpt.webp",
+        "width": 1200,
+        "height": 630
+      },
+      "inLanguage": "th",
+      "about": {
+        "@type": "Thing",
+        "name": "JLPT",
+        "description": "Japanese Language Proficiency Test"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Thai Japanese learners"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "หน้าแรก",
+          "item": "https://jlpt.yui-yuto.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "คอร์สเรียน Hub",
+          "item": "https://jlpt.yui-yuto.com/hub"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "คู่มือคำเชื่อมภาษาญี่ปุ่นทั้งหมด",
+          "item": "https://jlpt.yui-yuto.com/jlpt-japanese-conjunctions-complete-guide"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <a href="/" class="logo">JLPT Gyaru</a>
+        <a href="hub" class="cta-button" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">กลับหน้าคอร์ส</a>
+    </header>
+
+    <main style="padding-top: 80px;">
+        <div class="hero">
+            <span class="hero-tag" style="background: #F3E5F5; color: #7B1FA2;">Grammar & Particles (接続詞 - เซ็ตสึโซคุชิ)</span>
+            <h1 style="color: #7B1FA2;">สรุปคำเชื่อมภาษาญี่ปุ่น (Conjunctions)</h1>
+            <p style="color: #37474F;">เผยเทคนิคการจำและใช้คำเชื่อมประเภทต่างๆ เพื่อเขียนบทความและทำพาร์ทอ่าน Dokkai ในข้อสอบ JLPT ให้ได้คะแนนเต็ม!</p>
+            <a href="/" class="cta-button" style="background: linear-gradient(135deg, #AB47BC 0%, #7B1FA2 100%);">เริ่มฝึกในเกมเลย</a>
+        </div>
+
+        <div class="container" style="max-width: 900px; margin: 0 auto; padding: 20px;">
+            <article>
+                <!-- Introduction -->
+                <section class="custom-section">
+                    <h2 style="color:#7B1FA2; font-size:1.8rem; margin-bottom:15px; border-bottom: 3px solid #E1BEE7; padding-bottom:10px;">คำเชื่อม (接続詞 - Setsuzokushi) สำคัญอย่างไรในภาษาญี่ปุ่น ?</h2>
+                    <p style="line-height: 1.8; color: #455A64;">
+                        สวัสดีค่ะเพื่อนๆ! เวลาเราพูดหรือเขียนภาษาญี่ปุ่น เคยรู้สึกไหมคะว่าถ้าเราวางประโยคเรียงกันธรรมดาๆ มันจะดูแห้งและทื่อเกินไป? เช่น "วันนี้ฝนตก ฉันไม่ได้ไปโรงเรียน ฉันเหงามาก" การเชื่อมประโยคแบบนี้ทำให้ผู้ฟังรู้สึกติดขัดค่ะ แต่ถ้าเราใส่ <strong>คำเชื่อม (接続詞 - Setsuzokushi)</strong> เข้าไป เช่น "วันนี้ฝนตก <strong>ดังนั้น</strong>ฉันจึงไม่ได้ไปโรงเรียน <strong>และด้วยเหตุนั้น</strong>ฉันเลยเหงามาก" ประโยคจะไหลลื่นเป็นธรรมชาติขึ้นทันทีเลยค่ะ!
+                    </p>
+                    <p style="line-height: 1.8; color: #455A64;">
+                        ยิ่งไปกว่านั้น ในข้อสอบ <strong>JLPT พาร์ทการอ่าน (読解 - Dokkai)</strong> คำเชื่อมถือเป็น "คีย์เวิร์ดบอกทิศทาง" ของเนื้อหาทั้งหมดเลยล่ะค่ะ! ตัวอย่างเช่น ถ้าเราเจอคำเชื่อมบอกความขัดแย้งอย่าง <code>しかし (แต่ว่า)</code> เราจะรู้ทันทีว่าสิ่งที่ผู้เขียนต้องการเน้นย้ำที่สุดมักจะอยู่หลังคำนี้ค่ะ ดังนั้น การทำความเข้าใจประเภทและวิธีใช้คำเชื่อมจึงเหมือนได้อาวุธสำคัญที่จะทำให้ผ่านด่านข้อสอบยากๆ ได้อย่างสบายใจเลยค่ะ!
+                    </p>
+                </section>
+
+                <!-- Section 1: 原因・理由 -->
+                <section class="custom-section">
+                    <h2 style="color:#7B1FA2; font-size:1.6rem; margin-bottom:15px; border-bottom: 3px solid #E1BEE7; padding-bottom:10px;">1. คำเชื่อมบอก "เหตุผล / ผลลัพธ์" (順接 - Junsetsu)</h2>
+                    <p style="line-height: 1.8; color: #455A64;">
+                        เป็นคำเชื่อมที่ประโยคด้านหลังจะบอก "ผลลัพธ์" หรือประโยคด้านหลังบอก "สาเหตุ" จากประโยคด้านแรกค่ะ
+                    </p>
+
+                    <!-- Word 1 -->
+                    <div class="word-card" style="border-left-color: #AB47BC; background-color: #F3E5F5;">
+                        <h3 style="margin-top: 0; color: #7B1FA2;">だから (dakara) / ですから (desukara)</h3>
+                        <p style="line-height: 1.7; color: #37474F;">
+                            <strong>ความหมาย:</strong> ดังนั้น / เพราะฉะนั้น<br>
+                            <strong>วิธีใช้:</strong> ใช้เชื่อมเมื่อประโยคหลังเป็นผลลัพธ์ที่เป็นธรรมดาหรือการตัดสินใจของผู้พูดจากประโยคแรก มักใช้ในระดับภาษากลางๆ หรือภาษาพูดทั่วไปค่ะ
+                        </p>
+                        <div class="example-block">
+                            <strong>例文 (ตัวอย่าง):</strong><br>
+                            台風が来ています。<strong>だから</strong>、外出を控えてください。<br>
+                            (taifu ga kite imasu. dakara, gaishutsu wo hikaete kudasai)<br>
+                            <span style="color: #AB47BC;">คำแปล: พายุไต้ฝุ่นกำลังมา ดังนั้นกรุณาหลีกเลี่ยงการออกไปข้างนอกนะครับ/ค่ะ</span>
+                        </div>
+                    </div>
+
+                    <!-- Word 2 -->
+                    <div class="word-card" style="border-left-color: #AB47BC; background-color: #F3E5F5;">
+                        <h3 style="margin-top: 0; color: #7B1FA2;">したがって (shitagatte)</h3>
+                        <p style="line-height: 1.7; color: #37474F;">
+                            <strong>ความหมาย:</strong> ดังนั้น / ด้วยเหตุนี้ (เป็นทางการมาก)<br>
+                            <strong>วิธีใช้:</strong> พบบ่อยในเอกสารราชการ ข้อสอบอ่าน Dokkai ระดับสูง หรือรายงานวิชาการ เพื่อสรุปความสัมพันธ์ของเหตุผลและผลลัพธ์อย่างเป็นตรรกะค่ะ
+                        </p>
+                        <div class="example-block">
+                            <strong>例文 (ตัวอย่าง):</strong><br>
+                            本製品は壊れやすい。<strong>したがって</strong>、取り扱いには注意が必要だ。<br>
+                            (honseihin wa kowareyasui. shitagatte, toriatsukai ni wa chuui ga hitsuyou da)<br>
+                            <span style="color: #AB47BC;">คำแปล: ผลิตภัณฑ์นี้ชำรุดเสียหายได้ง่าย ด้วยเหตุนี้จึงต้องใช้ความระมัดระวังในการใช้งาน</span>
+                        </div>
+                    </div>
+
+                    <!-- Word 3 -->
+                    <div class="word-card" style="border-left-color: #AB47BC; background-color: #F3E5F5;">
+                        <h3 style="margin-top: 0; color: #7B1FA2;">なぜなら (nazenara)</h3>
+                        <p style="line-height: 1.7; color: #37474F;">
+                            <strong>ความหมาย:</strong> เพราะว่า / ทั้งนี้เป็นเพราะว่า<br>
+                            <strong>วิธีใช้:</strong> บอกผลลัพธ์ในประโยคแรกก่อน แล้วค่อยเปิดประโยคสองด้วย <code>なぜなら</code> เพื่อแจ้งสาเหตุอย่างเจาะลึก มักลงท้ายด้วย <code>〜からだ (karada)</code> เสมอค่ะ
+                        </p>
+                        <div class="example-block">
+                            <strong>例文 (ตัวอย่าง):</strong><br>
+                            私は日本語を勉強しています。<strong>なぜなら</strong>、日本で働きたい<strong>からだ</strong>。<br>
+                            (watashi wa nihongo wo benkyou shite imasu. nazenara, nihon de hatarakitai karada)<br>
+                            <span style="color: #AB47BC;">คำแปล: ฉันกำลังศึกษาภาษาญี่ปุ่น ทั้งนี้เป็นเพราะว่าฉันอยากทำงานที่ประเทศญี่ปุ่นนั่นเอง</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 2: 逆接 -->
+                <section class="custom-section">
+                    <h2 style="color:#7B1FA2; font-size:1.6rem; margin-bottom:15px; border-bottom: 3px solid #E1BEE7; padding-bottom:10px;">2. คำเชื่อมบอก "ความขัดแย้ง / หักมุม" (逆接 - Gyakusetsu)</h2>
+                    <p style="line-height: 1.8; color: #455A64;">
+                        ใช้แสดงว่าประโยคหลังมีเนื้อหาขัดแย้ง ไม่สอดคล้อง หรือตรงข้ามกับสิ่งที่เราคาดเดาจากประโยคแรกค่ะ ส่วนนี้สำคัญสุดๆ ในการอ่านจับใจความค่ะ!
+                    </p>
+
+                    <!-- Word 4 -->
+                    <div class="word-card" style="border-left-color: #AB47BC; background-color: #F3E5F5;">
+                        <h3 style="margin-top: 0; color: #7B1FA2;">しかし (shikashi) / だが (daga)</h3>
+                        <p style="line-height: 1.7; color: #37474F;">
+                            <strong>ความหมาย:</strong> แต่ทว่า / อย่างไรก็ตาม<br>
+                            <strong>วิธีใช้:</strong> เชื่อมข้อความขัดแย้งที่เป็นทางการ มักใช้ในงานเขียนหรือข้อสอบอย่างแพร่หลายเพื่อเปิดเผยข้อเท็จจริงอีกด้านหนึ่งค่ะ
+                        </p>
+                        <div class="example-block">
+                            <strong>例文 (ตัวอย่าง):</strong><br>
+                            一生懸命勉強した。<strong>しかし</strong>、不合格だった。<br>
+                            (isshoukenmei benkyou shita. shikashi, fugoukaku datta)<br>
+                            <span style="color: #AB47BC;">คำแปล: เรียนหนังสืออย่างขยันขันแข็ง แต่ทว่าผลสอบกลับไม่ผ่าน</span>
+                        </div>
+                    </div>
+
+                    <!-- Word 5 -->
+                    <div class="word-card" style="border-left-color: #AB47BC; background-color: #F3E5F5;">
+                        <h3 style="margin-top: 0; color: #7B1FA2;">それでも (soredemo)</h3>
+                        <p style="line-height: 1.7; color: #37474F;">
+                            <strong>ความหมาย:</strong> แม้จะเป็นอย่างนั้นก็ตาม / ถึงกระนั้น<br>
+                            <strong>วิธีใช้:</strong> ใช้ในสถานการณ์ที่แม้ประโยคแรกจะเกิดขึ้นแล้ว แต่ประโยคหลังก็ยังทำตัวตรงข้ามหรือดึงดันดำเนินต่อไปอยู่ดีค่ะ
+                        </p>
+                        <div class="example-block">
+                            <strong>例文 (ตัวอย่าง):</strong><br>
+                            雨が強く降っている。<strong>それでも</strong>、彼らはテニスを続けている。<br>
+                            (ame ga tsuyoku futte iru. soredemo, karera wa tennis wo tsudukete iru)<br>
+                            <span style="color: #AB47BC;">คำแปล: ฝนกำลังตกหนักอย่างมาก ถึงกระนั้นพวกเขาก็ยังคงเล่นเทนนิสต่อไป</span>
+                        </div>
+                    </div>
+
+                    <!-- Word 6 -->
+                    <div class="word-card" style="border-left-color: #AB47BC; background-color: #F3E5F5;">
+                        <h3 style="margin-top: 0; color: #7B1FA2;">ところが (tokoroga)</h3>
+                        <p style="line-height: 1.7; color: #37474F;">
+                            <strong>ความหมาย:</strong> แต่กลับปรากฏว่า... (หักมุมแบบเซอร์ไพรส์)<br>
+                            <strong>วิธีใช้:</strong> ประโยคหลังเป็นผลลัพธ์ที่เป็นการหักมุม นอกเหนือจากความคาดหมายอย่างสิ้นเชิง และสร้างความตกใจให้ผู้พูดค่ะ
+                        </p>
+                        <div class="example-block">
+                            <strong>例文 (ตัวอย่าง):</strong><br>
+                            晴れると思って傘を持たなかった。<strong>ところが</strong>、大雨が降ってきた。<br>
+                            (hareru to omotte kasa wo motanakatta. tokoroga, ooame ga futte kita)<br>
+                            <span style="color: #AB47BC;">คำแปล: คิดว่าท้องฟ้าจะปลอดโปร่งเลยไม่ได้พกร่มมาด้วย แต่กลับปรากฏว่าฝนตกลงมาห่าใหญ่</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 3: 並立・累加 -->
+                <section class="custom-section">
+                    <h2 style="color:#7B1FA2; font-size:1.6rem; margin-bottom:15px; border-bottom: 3px solid #E1BEE7; padding-bottom:10px;">3. คำเชื่อมบอก "การเสริมข้อมูล / เพิ่มเติม" (累加 - Ruika)</h2>
+                    <p style="line-height: 1.8; color: #455A64;">
+                        ใช้เมื่อเรามีประเด็นสองเรื่องขึ้นไปที่ไปในทิศทางเดียวกัน และต้องการเพิ่มน้ำหนักข้อมูลความสำคัญของเรื่องเข้าไปอีกค่ะ
+                    </p>
+
+                    <!-- Word 7 -->
+                    <div class="word-card" style="border-left-color: #AB47BC; background-color: #F3E5F5;">
+                        <h3 style="margin-top: 0; color: #7B1FA2;">そして (soshite)</h3>
+                        <p style="line-height: 1.7; color: #37474F;">
+                            <strong>ความหมาย:</strong> และ / แล้วก็<br>
+                            <strong>วิธีใช้:</strong> ใช้บอกข้อมูลเพิ่มเติมที่เชื่อมต่อกันอย่างเป็นธรรมชาติ หรือใช้เรียงลำดับการกระทำก่อนหลังค่ะ
+                        </p>
+                        <div class="example-block">
+                            <strong>例文 (ตัวอย่าง):</strong><br>
+                            東京へ行きました。<strong>そして</strong>、友達に会いました。<br>
+                            (tokyo e ikimashita. soshite, tomodachi ni aimashita)<br>
+                            <span style="color: #AB47BC;">คำแปล: ฉันเดินทางไปโตเกียว แล้วก็ได้พบเจอกับเพื่อนๆ ค่ะ</span>
+                        </div>
+                    </div>
+
+                    <!-- Word 8 -->
+                    <div class="word-card" style="border-left-color: #AB47BC; background-color: #F3E5F5;">
+                        <h3 style="margin-top: 0; color: #7B1FA2;">それに (soreni) / そのうえ (sono ue)</h3>
+                        <p style="line-height: 1.7; color: #37474F;">
+                            <strong>ความหมาย:</strong> ยิ่งไปกว่านั้น / แถมยังมี...อีกด้วย<br>
+                            <strong>วิธีใช้:</strong> ใช้พูดเสริมเพื่อโน้มน้าวใจหรือแสดงเหตุผลทับถมลงไปว่า มีแต่เรื่องดีๆ หรือเรื่องร้ายๆ สะสมต่อเนื่องกันค่ะ
+                        </p>
+                        <div class="example-block">
+                            <strong>例文 (ตัวอย่าง):</strong><br>
+                            この店は安いです。<strong>それに</strong>、とても美味しいです。<br>
+                            (kono mise wa yasui desu. soreni, tomodachi mo oishii desu)<br>
+                            <span style="color: #AB47BC;">คำแปล: ร้านนี้ราคาประหยัดมาก ยิ่งไปกว่านั้นยังอร่อยสุดๆ เลยล่ะค่ะ!</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 4: 対比・選択 -->
+                <section class="custom-section">
+                    <h2 style="color:#7B1FA2; font-size:1.6rem; margin-bottom:15px; border-bottom: 3px solid #E1BEE7; padding-bottom:10px;">4. คำเชื่อมบอก "การเปรียบเทียบ / เลือกอย่างใดอย่างหนึ่ง" (対比・選択)</h2>
+                    <p style="line-height: 1.8; color: #455A64;">
+                        เป็นคำเชื่อมที่ต้องการให้ผู้ฟังตัดสินใจเลือกข้อใดข้อหนึ่ง หรือบอกข้อมูลเพื่อทำการเปรียบเทียบความต่างระหว่างสองอย่างค่ะ
+                    </p>
+
+                    <!-- Word 9 -->
+                    <div class="word-card" style="border-left-color: #AB47BC; background-color: #F3E5F5;">
+                        <h3 style="margin-top: 0; color: #7B1FA2;">それとも (soretemo)</h3>
+                        <p style="line-height: 1.7; color: #37474F;">
+                            <strong>ความหมาย:</strong> หรือว่า / หรือจะเลือก...ดี<br>
+                            <strong>วิธีใช้:</strong> เชื่อมโยงคำถามสองประโยค เพื่อให้คู่สนทนาเลือกตัวเลือกใดตัวเลือกหนึ่ง มักใช้ในประโยคคำถามเสมอค่ะ
+                        </p>
+                        <div class="example-block">
+                            <strong>例文 (ตัวอย่าง):</strong><br>
+                            紅茶にしますか？<strong>それとも</strong>、コーヒーにしますか？<br>
+                            (koucha ni shimasu ka? soretemo, ko-hi- ni shimasu ka?)<br>
+                            <span style="color: #AB47BC;">คำแปล: จะรับเป็นชาฝรั่ง หรือว่าจะรับเป็นกาแฟดีคะ/ครับ?</span>
+                        </div>
+                    </div>
+
+                    <!-- Word 10 -->
+                    <div class="word-card" style="border-left-color: #AB47BC; background-color: #F3E5F5;">
+                        <h3 style="margin-top: 0; color: #7B1FA2;">または (matawa) / あるいは (aruiwa)</h3>
+                        <p style="line-height: 1.7; color: #37474F;">
+                            <strong>ความหมาย:</strong> หรือ / หรือไม่ก็<br>
+                            <strong>วิธีใช้:</strong> ใช้ในประโยคบอกเล่าที่เป็นทางการเพื่อแจ้งข้อเสนอแนะในการปฏิบัติ หรือชี้เงื่อนไขของตัวเลือกในการยื่นคำร้องค่ะ
+                        </p>
+                        <div class="example-block">
+                            <strong>例文 (ตัวอย่าง):</strong><br>
+                            書類は郵送、<strong>หรือ</strong>メールで送付してください。<br>
+                            (shorui wa yuusou, matawa mail de soufu shite kudasai)<br>
+                            <span style="color: #AB47BC;">คำแปล: กรุณาส่งเอกสารทางไปรษณีย์ หรือไม่ก็ส่งทางอีเมลก็ได้ค่ะ</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 5: 転換 -->
+                <section class="custom-section">
+                    <h2 style="color:#7B1FA2; font-size:1.6rem; margin-bottom:15px; border-bottom: 3px solid #E1BEE7; padding-bottom:10px;">5. คำเชื่อมบอก "การเปลี่ยนหัวข้อสนทนา" (転換 - Tenkan)</h2>
+                    <p style="line-height: 1.8; color: #455A64;">
+                        เมื่อคุยเรื่องหนึ่งอยู่ แล้วต้องการตัดบทเพื่อพูดเรื่องใหม่ที่เป็นคนละประเด็นกัน การใช้คำเชื่อมกลุ่มนี้จะช่วยให้บทสนทนาดูละมุนละไมและราบรื่นขึ้นค่ะ!
+                    </p>
+
+                    <!-- Word 11 -->
+                    <div class="word-card" style="border-left-color: #AB47BC; background-color: #F3E5F5;">
+                        <h3 style="margin-top: 0; color: #7B1FA2;">ところで (tokorode)</h3>
+                        <p style="line-height: 1.7; color: #37474F;">
+                            <strong>ความหมาย:</strong> ว่าแต่ว่า / จริงสิ...<br>
+                            <strong>วิธีใช้:</strong> คำเปลี่ยนเรื่องสุดคลาสสิก ใช้ดึงสติคู่สนทนาออกไปคุยหัวข้ออื่นๆ โดยสิ้นเชิงค่ะ
+                        </p>
+                        <div class="example-block">
+                            <strong>例文 (ตัวอย่าง):</strong><br>
+                            仕事の話はこれで終わりです。<strong>ところで</strong>、週末の予定は？<br>
+                            (shigoto no hanashi wa kore de owari desu. tokorode, shuumatsu no yotei wa?)<br>
+                            <span style="color: #AB47BC;">คำแปล: เรื่องงานคุยจบเท่านี้ค่ะ ว่าแต่ว่า วันหยุดสุดสัปดาห์นี้มีแพลนไปไหนไหมคะ?</span>
+                        </div>
+                    </div>
+
+                    <!-- Word 12 -->
+                    <div class="word-card" style="border-left-color: #AB47BC; background-color: #F3E5F5;">
+                        <h3 style="margin-top: 0; color: #7B1FA2;">さて (sate)</h3>
+                        <p style="line-height: 1.7; color: #37474F;">
+                            <strong>ความหมาย:</strong> เอาล่ะ / และขั้นตอนต่อไปก็คือ...<br>
+                            <strong>วิธีใช้:</strong> ใช้ขึ้นต้นบทเรียน หัวข้อข่าว หรือเปิดการประชุมเพื่อเข้าสู่ประเด็นถัดไปอย่างพร้อมเพรียงกันค่ะ
+                        </p>
+                        <div class="example-block">
+                            <strong>例文 (ตัวอย่าง):</strong><br>
+                            前回の復習は以上です。<strong>さて</strong>、本日の講義に入りましょう。<br>
+                            (zenkai no fukushuu wa ijou desu. sate, honjitsu no kougi ni hairimashou)<br>
+                            <span style="color: #AB47BC;">คำแปล: การทบทวนครั้งก่อนจบลงเท่านี้ครับ เอาล่ะ เรามาเริ่มบทบรรยายของวันนี้กันเถอะครับ</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Teachers' Tips -->
+                <section class="teachers-tip">
+                    <div class="teachers-tip-avatar">👩‍🏫</div>
+                    <div class="teachers-tip-content">
+                        <h4>คำแนะนำพิเศษจาก YUI เซนเซ</h4>
+                        <p>
+                            คำว่า <strong>しかし (shikashi)</strong> และ <strong>でも (demo)</strong> แม้จะแปลว่า "แต่" เหมือนกัน แต่ระดับความสุภาพต่างกันเยอะเลยนะคะ! <code>でも</code> นิยมใช้พูดคุยกับเพื่อนๆ หรือคนในครอบครัว ถ้าพูดทางการแบบติดต่อธุรกิจหรือในข้อสอบจับเวลาเขียน Rirekisho แนะนำให้ใช้ <code>しかし</code> หรือ <code>けれども</code> จะฟังดูเป็นมืออาชีพและสุภาพขึ้นเยอะเลยล่ะค่ะ!
+                        </p>
+                    </div>
+                </section>
+
+                <section class="teachers-tip" style="background: #E8F5E9; border-left-color: #2E7D32;">
+                    <div class="teachers-tip-avatar" style="border-color: #2E7D32;">👨‍🏫</div>
+                    <div class="teachers-tip-content">
+                        <h4 style="color: #2E7D32;">คำแนะนำพิเศษจาก YUTO เซนเซ</h4>
+                        <p>
+                            ในบทความสอบ Dokkai ของ JLPT N3-N2 มักจะมีโจทย์คำถามเติมช่องว่างตรงคำเชื่อมบ่อยสุดๆ ครับ! ทริคลัดของผมคือ "ให้อ่านประโยคก่อนหน้า และประโยคหลังอย่างรวดเร็วเพื่อเทียบความสัมพันธ์" ครับ ถ้ามันไหลไปในทางบวกบวก ก็มองหาพวกคำเชื่อมเสริมข้อมูล (そして, さらに) แต่ถ้ามันกลับทิศจากบวกไปลบ ลบไปบวก ก็ให้เดาคำขัดแย้ง (しかし, ところが) ไว้ก่อนเลยครับ!
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Vocab cards list to listen and play -->
+                <section class="custom-section">
+                    <h2 style="color:#7B1FA2; font-size:1.6rem; margin-bottom:15px; border-bottom: 3px solid #E1BEE7; padding-bottom:10px;">คลังคำเชื่อมเสียงอ่าน (Setsuzokushi Vocab Grid)</h2>
+                    <p style="font-size: 0.95rem; color: #555; margin-bottom: 20px;">* คลิกปุ่มสีม่วง 🔊 เพื่อฟังเสียงอ่านจากเซนเซได้เลยนะคะ!</p>
+                    
+                    <div class="vocab-grid">
+                        <div class="vocab-card">
+                            <div>
+                                <div class="vocab-word-jp">だから</div>
+                                <div class="vocab-word-kana">だから (dakara)</div>
+                                <div class="vocab-word-th">ดังนั้น (ทั่วไป)</div>
+                            </div>
+                            <button class="tts-btn" onclick="playTTS('だから')">🔊 ออกเสียง</button>
+                        </div>
+
+                        <div class="vocab-card">
+                            <div>
+                                <div class="vocab-word-jp">したがって</div>
+                                <div class="vocab-word-kana">したがって (shitagatte)</div>
+                                <div class="vocab-word-th">ดังนั้น (สุภาพ/ทางการ)</div>
+                            </div>
+                            <button class="vocab-card tts-btn" onclick="playTTS('したがって')" style="margin:0; width:auto; border-radius:8px;">🔊 ออกเสียง</button>
+                        </div>
+
+                        <div class="vocab-card">
+                            <div>
+                                <div class="vocab-word-jp">なぜなら</div>
+                                <div class="vocab-word-kana">なぜなら (nazenara)</div>
+                                <div class="vocab-word-th">เพราะว่า...นั่นเอง</div>
+                            </div>
+                            <button class="tts-btn" onclick="playTTS('なぜなら')">🔊 ออกเสียง</button>
+                        </div>
+
+                        <div class="vocab-card">
+                            <div>
+                                <div class="vocab-word-jp">しかし</div>
+                                <div class="vocab-word-kana">しかし (shikashi)</div>
+                                <div class="vocab-word-th">แต่ทว่า (ทางการ)</div>
+                            </div>
+                            <button class="tts-btn" onclick="playTTS('しかし')">🔊 ออกเสียง</button>
+                        </div>
+
+                        <div class="vocab-card">
+                            <div>
+                                <div class="vocab-word-jp">それでも</div>
+                                <div class="vocab-word-kana">それでも (soredemo)</div>
+                                <div class="vocab-word-th">ถึงอย่างนั้นก็ตาม</div>
+                            </div>
+                            <button class="tts-btn" onclick="playTTS('それでも')">🔊 ออกเสียง</button>
+                        </div>
+
+                        <div class="vocab-card">
+                            <div>
+                                <div class="vocab-word-jp">ところが</div>
+                                <div class="vocab-word-kana">ところが (tokoroga)</div>
+                                <div class="vocab-word-th">แต่กลับกลายเป็นว่า...</div>
+                            </div>
+                            <button class="tts-btn" onclick="playTTS('ところが')">🔊 ออกเสียง</button>
+                        </div>
+
+                        <div class="vocab-card">
+                            <div>
+                                <div class="vocab-word-jp">そして</div>
+                                <div class="vocab-word-kana">そして (soshite)</div>
+                                <div class="vocab-word-th">และ/หลังจากนั้นก็...</div>
+                            </div>
+                            <button class="tts-btn" onclick="playTTS('そして')">🔊 ออกเสียง</button>
+                        </div>
+
+                        <div class="vocab-card">
+                            <div>
+                                <div class="vocab-word-jp">それに</div>
+                                <div class="vocab-word-kana">それに (soreni)</div>
+                                <div class="vocab-word-th">นอกจากนั้น/แถมยัง...</div>
+                            </div>
+                            <button class="tts-btn" onclick="playTTS('それに')">🔊 ออกเสียง</button>
+                        </div>
+
+                        <div class="vocab-card">
+                            <div>
+                                <div class="vocab-word-jp">それとも</div>
+                                <div class="vocab-word-kana">それとも (soretemo)</div>
+                                <div class="vocab-word-th">หรือว่า (ให้เลือก)</div>
+                            </div>
+                            <button class="tts-btn" onclick="playTTS('それとも')">🔊 ออกเสียง</button>
+                        </div>
+
+                        <div class="vocab-card">
+                            <div>
+                                <div class="vocab-word-jp">ところで</div>
+                                <div class="vocab-word-kana">ところで (tokorode)</div>
+                                <div class="vocab-word-th">ว่าแต่ว่า (เปลี่ยนเรื่อง)</div>
+                            </div>
+                            <button class="tts-btn" onclick="playTTS('ところで')">🔊 ออกเสียง</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Interactive Quiz Box -->
+                <section class="quiz-container">
+                    <div class="quiz-title">
+                        <span>✏️</span> มินิแบบทดสอบเช็คความเข้าใจ (Setsuzokushi Quiz)
+                    </div>
+                    <p style="font-size: 0.95rem; color: #555; margin-bottom: 20px;">เลือกคำเชื่อมเติมในช่องว่างที่ถูกต้องที่สุดนะคะ!</p>
+
+                    <!-- Question 1 -->
+                    <div class="quiz-question">
+                        <div class="quiz-q-text">Q1: 今日は熱が39度もある。【　　】、会社を休むことにした。</div>
+                        <div class="quiz-options">
+                            <button class="quiz-opt" onclick="toggleExplanation('exp1')">1. だから (dakara) &lt;-- คำตอบที่ถูก</button>
+                            <button class="quiz-opt" onclick="toggleExplanation('exp1')">2. しかし (shikashi)</button>
+                            <button class="quiz-opt" onclick="toggleExplanation('exp1')">3. ところで (tokorode)</button>
+                            <button class="quiz-opt" onclick="toggleExplanation('exp1')">4. それとも (soretemo)</button>
+                        </div>
+                        <div id="exp1" class="quiz-explanation">
+                            <strong>คำอธิบายเฉลย:</strong> ตอบข้อ <strong>1. だから</strong> ค่ะ เพราะประโยคแรกระบุว่า "วันนี้มีไข้สูงถึง 39 องศา" และประโยคถัดมาบอกว่า "ตัดสินใจหยุกงาน" ซึ่งความสัมพันธ์เป็นเหตุเป็นผลกันโดยตรง จึงต้องใช้คำเชื่อม <strong>だから (ดังนั้น)</strong> ค่ะ!
+                        </div>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="quiz-question">
+                        <div class="quiz-q-text">Q2: 彼女は英語がとても上手だ。【　　】、日本語も上手に話せる。</div>
+                        <div class="quiz-options">
+                            <button class="quiz-opt" onclick="toggleExplanation('exp2')">1. なぜなら (nazenara)</button>
+                            <button class="quiz-opt" onclick="toggleExplanation('exp2')">2. それに (soreni) &lt;-- คำตอบที่ถูก</button>
+                            <button class="quiz-opt" onclick="toggleExplanation('exp2')">3. ところが (tokoroga)</button>
+                            <button class="quiz-opt" onclick="toggleExplanation('exp2')">4. したがって (shitagatte)</button>
+                        </div>
+                        <div id="exp2" class="quiz-explanation">
+                            <strong>คำอธิบายเฉลย:</strong> ตอบข้อ <strong>2. それに</strong> ค่ะ ประโยคแรกบอกว่า "เธอเก่งภาษาอังกฤษมาก" และประโยคสองบอกว่า "พูดภาษาญี่ปุ่นได้เก่งด้วย" ซึ่งเป็นการเพิ่มเติมข้อมูลในแง่บวกเสริมน้ำหนักทักษะภาษา จึงต้องใช้ <strong>それに (นอกจากนั้น/ยิ่งไปกว่านั้น)</strong> ค่ะ!
+                        </div>
+                    </div>
+                </section>
+
+                <!-- FAQ Section -->
+                <section class="custom-section">
+                    <h2 style="color:#7B1FA2; font-size:1.8rem; margin-bottom:15px; border-bottom: 3px solid #E1BEE7; padding-bottom:10px;">คำถามที่พบบ่อย (FAQs) - ไขข้อข้องใจคำเชื่อม</h2>
+                    
+                    <div class="faq-card">
+                        <div class="faq-question">Q1: ทำไมในข่าวญี่ปุ่นผมถึงเจอคำว่า したがって (shitagatte) บ่อยกว่า だから (dakara) ครับ?</div>
+                        <div class="faq-answer">
+                            <strong>คำตอบจาก YUTO เซนเซ:</strong> เพราะว่า <code>したがって</code> เป็นคำเชื่อมทางตรรกศาสตร์ที่มีความน่าเชื่อถือทางวิชาการและมีความสุภาพเป็นทางการสูงสุดครับ ในขณะที่ <code>だから</code> เป็นภาษาพูดหรือภาษาในชีวิตประจำวันทั่วไปที่ฟังดูเป็นเรื่องส่วนตัวและการตัดสินใจส่วนบุคคลมากกว่าครับ ข่าวญี่ปุ่นต้องการสื่อสารข้อมูลที่น่าเชื่อถือและเป็นกลาง จึงหลีกเลี่ยงการใช้ <code>だから</code> ในการรายงานนั่นเองครับ
+                        </div>
+                    </div>
+
+                    <div class="faq-card">
+                        <div class="faq-question">Q2: สำนวน しかし (shikashi) กับ だが (daga) แตกต่างกันอย่างไรบ้างคะ?</div>
+                        <div class="faq-answer">
+                            <strong>คำตอบจาก YUI เซนเซ:</strong> สองคำนี้ใช้นำประโยคเพื่อแสดงความขัดแย้งสุภาพทั้งคู่ค่ะ แต่ <code>しかし</code> มักใช้ขัดแย้งประโยคเพื่อเน้นทัศนะความคิดเห็นหรือมุมมองที่ผู้เขียนอยากจะอธิบายเสนอแนะต่อไป ส่วน <code>だが</code> มักใช้ในการเขียนรายงานเชิงอภิปรายเปรียบเทียบข้อมูลดิบสองฝั่ง เพื่อแสดงผลลัพธ์ที่เป็นความจริงตรงข้ามกันอย่างชัดเจนค่ะ
+                        </div>
+                    </div>
+
+                    <div class="faq-card">
+                        <div class="faq-question">Q3: คำเชื่อม ちなみに (chinamini) มีความหมายแตกต่างจาก ところで (tokorode) อย่างไรครับ?</div>
+                        <div class="faq-answer">
+                            <strong>คำตอบจาก YUTO เซนเซ:</strong> แตกต่างกันมากครับ! <code>ところで</code> คือการ "เปลี่ยนไปคุยเรื่องใหม่เลย" ส่วน <code>ちなみに (chinamini - อนึ่ง/อนึ่งเพิ่มเติม)</code> คือการเพิ่มข้อมูลปลีกย่อยที่ <strong>"ยังคงมีความเกี่ยวข้องกับเรื่องเดิมอยู่"</strong> ครับ เช่น พูดคุยถึงเรื่องสถิติยอดขาย แล้วแอบบอกข้อมูลเสริมเล็กๆ น้อยๆ ว่าลูกค้าผู้หญิงชอบซื้อสินค้าชิ้นนี้มากกว่า เป็นการเพิ่มเติมเรื่องไม่สำคัญแต่เชื่อมโยงกันครับ
+                        </div>
+                    </div>
+                </section>
+
+                <div class="page-nav">
+                    <a class="nav-btn" href="/">🎮 ย้อนกลับหน้าแรก</a>
+                    <a class="nav-btn" href="hub">คอร์สเรียน Hub 🏠</a>
+                    <a class="nav-btn" href="sitemap">แผนผังเว็บไซต์ 📖</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 YUI &amp; YUTO เซนเซ. สงวนลิขสิทธิ์ทั้งหมด</p>
+        <p style="margin-top: 10px;">
+            <a href="/">หน้าหลัก</a> | 
+            <a href="hub">คอร์สเรียนทั้งหมด</a> | 
+            <a href="sitemap">แผนผังเว็บไซต์ (Sitemap)</a> |
+            <a href="privacy-policy">นโยบายความเป็นส่วนตัว</a>
+        </p>
+    </footer>
+
+    <!-- Dynamic Ad Banner -->
+    <script>
+    (function() {
+      function initAdBanner() {
+        var path = window.location.pathname.toLowerCase();
+        if (path === '/' || path === '/index.html' || path.indexOf('play') !== -1 || path.indexOf('index') !== -1) {
+          return; 
+        }
+        
+        var isMobile = window.innerWidth <= 768;
+        var klookWidget = '';
+        if (isMobile) {
+          klookWidget = '<ins class="klk-aff-widget" data-wid="115246" data-bgtype="Shinkansen" data-adid="1305318" data-lang="th" data-prod="banner" data-width="468" data-height="60"><a href="//www.klook.com/?aid=">Klook.com</a></ins>';
+        } else {
+          klookWidget = '<ins class="klk-aff-widget" data-wid="115246" data-height="340px" data-adid="1305242" data-lang="th" data-prod="search_vertical" data-currency="THB"><a href="//www.klook.com/?aid=">Klook.com</a></ins>';
+        }
+
+        var adHtml = '<button id="close-ad-banner" style="position: absolute; top: -10px; left: -10px; background: #334155; border: 2px solid #0f172a; color: white; border-radius: 50%; width: 28px; height: 28px; font-size: 14px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 100000; box-shadow: 0 2px 5px rgba(0,0,0,0.3); padding: 0;">✕</button>' +
+                     '<div class="ad-text" style="font-size: 12px; color: #00e5ff; margin-bottom: 6px; font-weight: bold; font-family: \'Outfit\', \'Noto Sans Thai\', sans-serif; position: relative; z-index: 2; text-align: center;">เช็คราคาตั๋วไปญี่ปุ่นได้ที่นี่! ✈️</div>' +
+                     '<div class="klook-wrapper" style="width: 100%; display: flex; justify-content: center; position: relative;">' + klookWidget + '</div>';
+        
+        var adContainer = document.createElement('div');
+        adContainer.id = 'dynamic-sticky-ad-banner';
+        adContainer.innerHTML = adHtml;
+        
+        var style = document.createElement('style');
+        style.innerHTML = 
+          '#dynamic-sticky-ad-banner {' +
+          '  position: fixed;' +
+          '  right: 20px;' +
+          '  bottom: 20px;' +
+          '  z-index: 99999;' +
+          '  background: rgba(15, 23, 42, 0.95);' +
+          '  border: 1px solid rgba(255, 255, 255, 0.1);' +
+          '  border-radius: 12px;' +
+          '  padding: 10px;' +
+          '  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.5);' +
+          '  text-align: center;' +
+          '  display: flex;' +
+          '  flex-direction: column;' +
+          '  align-items: center;' +
+          '  width: 320px;' +
+          '  transform-origin: bottom right;' +
+          '  transform: scale(0.85);' +
+          '}' +
+          '#dynamic-sticky-ad-banner ins {' +
+          '  width: 100%;' +
+          '}' +
+          '@media (max-width: 768px) {' +
+          '  #dynamic-sticky-ad-banner {' +
+          '    bottom: 75px;' +
+          '    right: 5px;' +
+          '    left: 5px;' +
+          '    width: calc(100% - 10px);' +
+          '    border-radius: 12px;' +
+          '    transform: none;' +
+          '    flex-direction: column;' +
+          '    align-items: center;' +
+          '    height: auto;' +
+          '    padding: 10px 5px 5px;' +
+          '  }' +
+          '  #dynamic-sticky-ad-banner .ad-text {' +
+          '    margin: 0 0 6px 0 !important;' +
+          '    font-size: 12px !important;' + 
+          '    text-align: center;' +
+          '    width: 100%;' +
+          '  }' +
+          '  .klook-wrapper {' +
+          '    width: 100% !important;' + 
+          '    height: 42px;' +
+          '    position: relative;' +
+          '    overflow: hidden;' +
+          '  }' +
+          '  .klook-wrapper ins {' +
+          '    position: absolute;' +
+          '    top: 0;' +
+          '    left: 50%;' +
+          '    width: 468px !important;' +
+          '    transform: translateX(-50%) scale(0.7);' +
+          '    transform-origin: top center;' +
+          '    display: block;' +
+          '  }' +
+          '  #close-ad-banner {' +
+          '    top: -10px !important;' +
+          '    left: -5px !important;' +
+          '    width: 28px !important;' +
+          '    height: 28px !important;' +
+          '    font-size: 14px !important;' +
+          '  }' +
+          '}';
+        
+        document.head.appendChild(style);
+        document.body.appendChild(adContainer);
+        
+        var closeBtn = document.getElementById('close-ad-banner');
+        if (closeBtn) {
+          closeBtn.addEventListener('click', function() {
+            adContainer.style.display = 'none';
+          });
+        }
+        
+        (function (d, sc, u) {
+          var s = d.createElement(sc),
+            p = d.getElementsByTagName(sc)[0];
+          s.type = "text/javascript";
+          s.async = true;
+          s.src = u;
+          p.parentNode.insertBefore(s, p);
+        })(
+          document,
+          "script",
+          "https://affiliate.klook.com/widget/fetch-iframe-init.js"
+        );
+      }
+      
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initAdBanner);
+      } else {
+        initAdBanner();
+      }
+    })();
+    </script>
+</body>
+</html>
