@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="date" content="2026/07/05">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือเขียนอีเมลและข้อความแชทธุรกิจภาษาญี่ปุ่น | ตัวอย่างประโยคและมารยาทการทำงาน | JLPT Gyaru</title>
+    <link rel="canonical" href="https://jlpt.yui-yuto.com/japan-business-email-chat-japanese-writing">
+    <link rel="icon" type="image/jpeg" href="images/icon_jlpt.webp">
+    <link rel="apple-touch-icon" href="images/icon_jlpt.webp">
+    <meta name="description" content="คู่มือเจาะลึกการเขียนอีเมลธุรกิจภาษาญี่ปุ่นและการส่งข้อความแชท (Slack, Teams, Line) สำหรับคนไทยที่ทำงานในบริษัทญี่ปุ่น รวบรวมรูปแบบประโยคขึ้นต้น-ลงท้าย คำสุภาพ (Keigo) ตัวอย่างอีเมลนัดหมาย ขอบคุณ ขอโทษ และมารยาทการสื่อสารที่ถูกต้อง">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://jlpt.yui-yuto.com/japan-business-email-chat-japanese-writing">
+    <meta property="og:title" content="คู่มือเขียนอีเมลและข้อความแชทธุรกิจภาษาญี่ปุ่น | ตัวอย่างประโยคและมารยาทการทำงาน | JLPT Gyaru">
+    <meta property="og:description" content="คู่มือเจาะลึกการเขียนอีเมลธุรกิจภาษาญี่ปุ่นและการส่งข้อความแชท สำหรับคนไทยที่ทำงานในบริษัทญี่ปุ่น รวบรวมรูปแบบประโยค คำสุภาพ และมารยาทการสื่อสารที่ถูกต้อง">
+    <meta property="og:image" content="images/ogp_jlpt.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://jlpt.yui-yuto.com/japan-business-email-chat-japanese-writing">
+    <meta property="twitter:title" content="คู่มือเขียนอีเมลและข้อความแชทธุรกิจภาษาญี่ปุ่น | JLPT Gyaru">
+    <meta property="twitter:description" content="คู่มือเจาะลึกการเขียนอีเมลธุรกิจภาษาญี่ปุ่นและการส่งข้อความแชท รวบรวมรูปแบบประโยคและตัวอย่างใช้งานจริง">
+    <meta property="twitter:image" content="images/ogp_jlpt.webp">
+
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&family=Outfit:wght@400;600;800&family=Noto+Sans+Thai:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #0b192c;
+            --container-bg: #1e3e62;
+            --primary: #00adb5;
+            --primary-hover: #393e46;
+            --accent: #eee;
+            --highlight: #00fff5;
+            --text-primary: #ffffff;
+            --text-secondary: #aad8d3;
+            --card-bg: rgba(0, 173, 181, 0.15);
+            --card-border: rgba(0, 255, 245, 0.3);
+            --dialogue-interviewer-bg: rgba(0, 173, 181, 0.25);
+            --dialogue-candidate-bg: rgba(255, 255, 255, 0.08);
+            --font-main: 'Kanit', 'Noto Sans Thai', sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-main);
+            line-height: 1.8;
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            background: rgba(11, 25, 44, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--card-border);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span { color: #fff; }
+
+        .header-btn {
+            background: linear-gradient(135deg, var(--primary), #008891);
+            color: white;
+            padding: 8px 18px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 173, 181, 0.4);
+        }
+
+        .header-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 173, 181, 0.6);
+        }
+
+        .hero {
+            padding: 140px 5% 60px;
+            text-align: center;
+            background: radial-gradient(circle at center, rgba(0, 173, 181, 0.2) 0%, rgba(11, 25, 44, 1) 70%);
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            color: var(--highlight);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #ffffff;
+            text-shadow: 0 0 20px rgba(0, 255, 245, 0.3);
+            line-height: 1.4;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px 80px;
+        }
+
+        .intro-section {
+            background: var(--container-bg);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 40px;
+            border: 1px solid var(--card-border);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .intro-text {
+            font-size: 1.15rem;
+            color: #ffffff;
+            line-height: 1.9;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--highlight);
+            margin: 50px 0 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .vocab-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0 40px;
+            background: var(--container-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+        }
+
+        .vocab-table th {
+            background: var(--primary);
+            color: #ffffff;
+            padding: 16px;
+            text-align: left;
+            font-size: 1.05rem;
+        }
+
+        .vocab-table td {
+            padding: 16px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            color: #ffffff;
+        }
+
+        .vocab-table tr:hover {
+            background: rgba(0, 173, 181, 0.1);
+        }
+
+        .jp-text {
+            font-weight: 700;
+            color: var(--highlight);
+            font-size: 1.1rem;
+        }
+
+        .kana-text {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .info-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid var(--primary);
+            padding: 25px;
+            border-radius: 0 12px 12px 0;
+            margin: 30px 0;
+        }
+
+        .info-card h4 {
+            color: var(--highlight);
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .template-box {
+            background: #0f172a;
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px 0 40px;
+            font-family: 'Courier New', Courier, monospace;
+            overflow-x: auto;
+        }
+
+        .template-header {
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .template-body {
+            color: #f8fafc;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .faq-q {
+            font-weight: 700;
+            color: var(--highlight);
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .faq-a {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .related-links {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .related-links h3 {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 25px;
+        }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .link-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 20px;
+            text-decoration: none;
+            color: #ffffff;
+            transition: all 0.3s ease;
+        }
+
+        .link-card:hover {
+            transform: translateY(-3px);
+            background: rgba(0, 173, 181, 0.25);
+            box-shadow: 0 5px 15px rgba(0, 173, 181, 0.2);
+        }
+
+        .link-card strong {
+            display: block;
+            color: var(--highlight);
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+        }
+
+        .link-card br + text {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        footer {
+            background: #0b192c;
+            border-top: 1px solid var(--card-border);
+            padding: 40px 5%;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+
+        footer a:hover {
+            color: var(--highlight);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            .container { padding: 20px 15px; }
+            .section-title { font-size: 1.4rem; }
+            .links-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CCYNPFD7PR"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-CCYNPFD7PR');
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <link rel="manifest" href="/manifest.json">
+</head>
+<body>
+
+    <header>
+        <a href="/" class="logo">
+            JLPT <span>Gyaru</span>
+        </a>
+        <a href="hub" class="header-btn">คอร์สทั้งหมด</a>
+    </header>
+
+    <div class="hero">
+        <span class="hero-tag">Business & Career</span>
+        <h1>คู่มือเขียนอีเมลและแชทธุรกิจภาษาญี่ปุ่น<br>เขียนโปรอย่างไรให้ได้ใจเจ้านายและลูกค้า</h1>
+        <p>เรียนรู้วิธีการสื่อสาร in องค์กรญี่ปุ่นอย่างมืออาชีพ ตั้งแต่โครงสร้างอีเมล วลีสุภาพ (Keigo) จนถึงมารยาทการแชทผ่าน Slack และ Teams</p>
+    </div>
+
+    <div class="container">
+        <div class="intro-section">
+            <p class="intro-text">
+                สวัสดีค่ะเพื่อนๆ ทุกคน! วันนี้ YUI & YUTO เซนเซ จะมาแชร์ทักษะการทำงานในญี่ปุ่นที่สำคัญสุดๆ ชนิดที่ขาดไม่ได้เลยสำหรับการทำงานในยุคปัจจุบัน นั่นก็คือ <strong>"การเขียนอีเมลและการส่งแชทธุรกิจภาษาญี่ปุ่น"</strong> ค่ะ! หลายคนเรียนภาษาญี่ปุ่นสอบผ่านระดับ N3 หรือ N2 มาแล้ว แต่พอต้องเข้าทำงานจริงในบริษัทญี่ปุ่น กลับยืนงงในดงอีเมล เพราะภาษาที่ใช้ในการพิมพ์สื่อสารในที่ทำงานนั้นแตกต่างจากภาษาพูดในชีวิตประจำวันอย่างมากค่ะ วัฒนธรรมญี่ปุ่นให้ความสำคัญกับลำดับความอาวุโสและความสุภาพอย่างสุดขั้ว การเขียนข้อความผิดชีวิตเปลี่ยนอาจทำให้ภาพลักษณ์ของเราดูไม่เป็นมืออาชีพได้เลยค่ะ ในบทความนี้เราจะพาไปเจาะลึกตั้งแต่โครงสร้างของอีเมลธุรกิจ วลีตายตัวที่ต้องพิมพ์บ่อยๆ ตัวอย่างเทมเพลตพร้อมก๊อปปี้ไปใช้งาน และที่สำคัญคือ มารยาทการแชทผ่านแอปยอดฮิตอย่าง Slack หรือ Microsoft Teams ที่คนทำงานยุคนี้ต้องรู้ให้ครบถ้วนกันค่ะ!
+            </p>
+        </div>
+
+        <h2 class="section-title">1. โครงสร้างพื้นฐานของอีเมลธุรกิจภาษาญี่ปุ่น (อีเมล 5 ส่วนสำคัญ)</h2>
+        <p style="margin-bottom: 20px;">
+            อีเมลธุรกิจของญี่ปุ่นมีโครงสร้างที่เป็นระเบียบและเป็นแบบแผนตายตัวมากๆ ค่ะ ไม่ว่าคุณจะเขียนถึงลูกค้าภายนอกหรือผู้บริหารภายในองค์กร คุณจะต้องเรียงลำดับเนื้อหาตามโครงสร้าง 5 ส่วนหลักนี้เสมอเพื่อให้ผู้รับอ่านและเข้าใจได้ทันทีค่ะ
+        </p>
+
+        <div class="info-card">
+            <h4>💡 โครงสร้างอีเมลธุรกิจญี่ปุ่นประกอบด้วยอะไรบ้าง?</h4>
+            <ol style="padding-left: 20px; color: #ffffff;">
+                <li style="margin-bottom: 12px;"><strong>ชื่อเรื่อง (件名 - Kenmei):</strong> ต้องสั้น กระชับ และระบุใจความสำคัญอย่างตรงไปตรงมา พร้อมใส่ชื่อบริษัทหรือชื่อผู้ส่งไว้ in วงเล็บเหลี่ยมด้านท้ายค่ะ เช่น 【日程調整】... หรือ 【ご相談】...</li>
+                <li style="margin-bottom: 12px;"><strong>ชื่อผู้รับ (宛先 - Atesaki):</strong> เริ่มต้นบรรทัดแรกด้วยชื่อบริษัท แผนก และชื่อจริงของผู้รับตามด้วยคำลงท้ายสุภาพเสมอ เช่น 株式会社〇〇　営業部　山田様 (คุณยามาดะ แผนกขาย บริษัท 〇〇)</li>
+                <li style="margin-bottom: 12px;"><strong>บทนำและการแนะนำตัว (挨拶・名乗り - Aisatsu / Nanori):</strong> กล่าวคำทักทายมาตรฐานธุรกิจ เช่น "お世話になっております" (ขอขอบพระคุณที่คอยสนับสนุนด้วยดีเสมอมา) แล้วตามด้วยชื่อตนเอง เช่น "JLPT Gyaruของユイです"</li>
+                <li style="margin-bottom: 12px;"><strong>เนื้อหาหลัก (本文 - Honbun):</strong> เขียนเนื้อหาเรื่องที่ต้องการติดต่ออย่างเป็นระเบียบ ใช้การเว้นบรรทัดบ่อยๆ เพื่อให้อ่านง่ายขึ้น ไม่ควรเขียนเป็นพารากราฟยาวพรืดค่ะ</li>
+                <li style="margin-bottom: 12px;"><strong>ประโยคลงท้ายและคำลงนาม (結び・署名 - Musubi / Shomei):</strong> ลงท้ายด้วยประโยคฝากเนื้อฝากตัว เช่น "よろしくお願いいたします" และปิดท้ายอีเมลด้วยกล่องข้อมูลติดต่อ (署名) ของเราอย่างละเอียดเสมอค่ะ</li>
+            </ol>
+        </div>
+
+        <h2 class="section-title">2. วลีทองคำที่ใช้บ่อยที่สุด in อีเมลธุรกิจ (Business Phrases)</h2>
+        <p style="margin-bottom: 20px;">
+            การจำวลีตายตัวเหล่านี้จะช่วยให้คุณเขียนอีเมลเสร็จเร็วขึ้นกว่าเดิม 10 เท่าค่ะ ลองมาดูคำศัพท์และประโยคทักทาย-ลงท้ายมาตรฐานที่ต้องใช้ in ชีวิตประจำวันกันค่ะ
+        </p>
+
+        <table class="vocab-table">
+            <thead>
+                <tr>
+                    <th>คำศัพท์ / ประโยคภาษาญี่ปุ่น</th>
+                    <th>คำอ่าน (Romaji)</th>
+                    <th>ความหมาย / สถานการณ์ที่ใช้</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="jp-text">いつもお世話になっております。</td>
+                    <td class="kana-text">Itsumo osewa ni natte orimasu.</td>
+                    <td>ขอบคุณที่คอยสนับสนุนด้วยดีเสมอมา (ประโยคเปิดอีเมลถึงลูกค้าภายนอกบริษัท)</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">お疲れ様です。</td>
+                    <td class="kana-text">Otsukaresama desu.</td>
+                    <td>ขอบคุณในความเหน็ดเหนื่อย / สวัสดีค่ะ (ประโยคเปิดสำหรับคนในบริษัทเดียวกัน)</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">突然のご連絡にて失礼いたします。</td>
+                    <td class="kana-text">Totsuzen no gorenraku nite shitsurei itashimasu.</td>
+                    <td>ขออภัยที่ติดต่อมาอย่างกะทันหัน (ใช้เปิดอีเมลเมื่อติดต่อหาคนคนนั้นเป็นครั้งแรก)</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">ご確認のほど、よろしくお願いいたします。</td>
+                    <td class="kana-text">Gokakunin no hodo, yoroshiku onegai itashimasu.</td>
+                    <td>รบกวนช่วยตรวจสอบข้อมูลดังกล่าวด้วยค่ะ (ประโยคลงท้ายยอดฮิต)</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">ご検討いただけますと幸いです。</td>
+                    <td class="kana-text">Gokentō itadakemasu to saiwai desu.</td>
+                    <td>จะยินดีอย่างยิ่งหากท่านจะนำไปพิจารณา (ขอให้พิจารณาข้อเสนอหรือโครงการ)</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">取り急ぎ、お礼申し上げます。</td>
+                    <td class="kana-text">Toriisogi, orei mōshiagemasu.</td>
+                    <td>ขอส่งอีเมลฉบับนี้มาเพื่อขอบคุณ in เบื้องต้นก่อนค่ะ (ใช้อย่างรวดเร็วหลังจบงาน)</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">大変失礼いたしました。</td>
+                    <td class="kana-text">Taihen shitsurei itashimasu.</td>
+                    <td>ขออภัยอย่างสูง / ขอประทานโทษอย่างสูง (ใช้แสดงความเสียใจเมื่อทำผิดพลาด)</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">ご不明な点がございましたら、お気軽にご連絡ください。</td>
+                    <td class="kana-text">Gofumeina ten ga gozaimashitara, okigaruni gorenraku kudasai.</td>
+                    <td>หากมีข้อสงสัยหรือจุดที่ไม่ชัดเจนใดๆ สามารถติดต่อสอบถามเข้ามาได้ตลอดเวลาค่ะ</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-title">3. เทมเพลตอีเมลธุรกิจ 4 แบบยอดนิยม (พร้อมก๊อปปี้ใช้งานจริง)</h2>
+        <p style="margin-bottom: 15px;">
+            นี่คือตัวอย่างแบบฟอร์มอีเมลที่ผ่านการตรวจสอบโดยอาจารย์ชาวญี่ปุ่นของพวกเราค่ะ สามารถนำไปเปลี่ยนข้อมูล in วงเล็บแล้วส่งจริงได้ทันทีเลยนะคะ!
+        </p>
+
+        <!-- Template 1: Introduce yourself to external client -->
+        <h3 style="color: var(--highlight); margin: 30px 0 15px;">① อีเมลแนะนำตัวหาลูกค้าภายนอกบริษัทเป็นครั้งแรก (新規挨拶メール)</h3>
+        <div class="template-box">
+            <div class="template-header">
+                件名：【ご挨拶】株式会社[ชื่อบริษัทเรา]の[ชื่อเรา]と申します
+            </div>
+            <div class="template-body">
+                [ชื่อบริษัทลูกค้า]株式会社<br>
+                [ชื่อแผนกของลูกค้า]部<br>
+                [ชื่อลูกค้า]様<br>
+                <br>
+                突然のご連絡にて失礼いたします。<br>
+                株式会社[ชื่อบริษัทเรา] [ชื่อแผนกเรา]ของ[ชื่อเรา]と申します。<br>
+                <br>
+                この度、貴社との新プロジェクトの担当をさせていただくことになりましたので、<br>
+                書面（メール）にて恐縮ながらご挨拶申し上げます。<br>
+                <br>
+                弊社は[ระบุธุรกิจของบริษัทเราสั้นๆ เช่น ITサービスを提供している企業]でございます。<br>
+                一度、ご挨拶を兼ねて、弊社のサービスについて簡単にご紹介させていただきたく存じます。<br>
+                <br>
+                ご多忙中大変恐れ入りますが、来週前半で15分ほどお時間をいただくことは可能でしょうか。<br>
+                ご検討のほど、何卒よろしくお願い申し上げます。<br>
+                <br>
+                --------------------------------------------------<br>
+                株式会社[ชื่อบริษัทเรา]　[ชื่อแผนกเรา]<br>
+                [ชื่อเรา] ([ชื่อเราเป็นภาษาอังกฤษ/คาตาคานะ])<br>
+                Email: user@example.com<br>
+                TEL: 03-XXXX-XXXX<br>
+                --------------------------------------------------
+            </div>
+        </div>
+
+        <!-- Template 2: Schedule Adjustment -->
+        <h3 style="color: var(--highlight); margin: 30px 0 15px;">② อีเมลนัดหมายและขอปรับเวลาการประชุม (日程調整メール)</h3>
+        <div class="template-box">
+            <div class="template-header">
+                件名：【日程調整】お打ち合わせ候補日についてのご連絡
+            </div>
+            <div class="template-body">
+                株式会社〇〇　開発部<br>
+                山田様<br>
+                <br>
+                いつもお世話になっております。<br>
+                株式会社[ชื่อบริษัทเรา]の[ชื่อเรา]です。<br>
+                <br>
+                次回のお打ち合わせに関しまして、以下の日程で調整が可能でしょうか。<br>
+                候補日を提示させていただきますので、ご都合の良い日時をご教示いただけますと幸いです。<br>
+                <br>
+                【候補日時】<br>
+                1. 7月10日（月）13:00 - 14:00<br>
+                2. 7月12日（水）10:00 - 11:00<br>
+                3. 7月13日（木）15:00 - 16:00<br>
+                <br>
+                ※いずれもオンライン（Zoom）での開催を想定しております。<br>
+                上記でご都合が悪い場合は、お手数ですが別の日程をご指定いただけますと幸いです。<br>
+                <br>
+                お忙しいところ恐縮ですが、ご確認のほどよろしくお願いいたします。
+            </div>
+        </div>
+
+        <!-- Template 3: Thank you email -->
+        <h3 style="color: var(--highlight); margin: 30px 0 15px;">③ อีเมลขอบคุณหลังจากการประชุมเสร็จสิ้น (お礼メール)</h3>
+        <div class="template-box">
+            <div class="template-header">
+                件名：【お礼】本日のお打ち合わせありがとうございました
+            </div>
+            <div class="template-body">
+                株式会社〇〇　営業部<br>
+                鈴木様<br>
+                <br>
+                いつもお世話になっております。<br>
+                株式会社[ชื่อบริษัทเรา]の[ชื่อเรา]です。<br>
+                <br>
+                本日は、お打ち合わせのお時間をいただき、誠にありがとうございました。<br>
+                <br>
+                本日ご相談いたしました「[ชื่อเรื่องที่ประชุมกัน]」につきましては、<br>
+                ご指摘いただいた点を反映し、来週月曜日までに修正案をお送りいたします。<br>
+                <br>
+                今後とも引き続きよろしくお願い申し上げます。<br>
+                取り急ぎ、本日のお礼まで申し上げます。
+            </div>
+        </div>
+
+        <!-- Template 4: Apology email -->
+        <h3 style="color: var(--highlight); margin: 30px 0 15px;">④ อีเมลขอโทษเมื่อทำงานล่าช้าหรือเกิดความผิดพลาด (謝罪メール)</h3>
+        <div class="template-box">
+            <div class="template-header">
+                件名：【お詫び】納品の遅延に関するご報告とお詫び
+            </div>
+            <div class="template-body">
+                株式会社〇〇　企画部<br>
+                佐藤様<br>
+                <br>
+                いつもお世話になっております。<br>
+                株式会社[ชื่อบริษัทเรา]の[ชื่อเรา]です。<br>
+                <br>
+                本日〇〇時までに納品予定でした「[ชื่อเอกสาร/ชิ้นงาน]」につきまして、<br>
+                システムの不具合が発生したため、納品に遅れが生じております。<br>
+                多大なご迷惑をおかけし、深くお詫び申し上げます。<br>
+                <br>
+                現在の復旧状況から、本日18:00までには納品できる見込みでございます。<br>
+                納品が完了次第、改めてご連絡いたします。<br>
+                <br>
+                今後はこのような事態が発生しないよう、管理体制の徹底に努めてまいります。<br>
+                重ねてではございますが、この度の遅延につきまして深くお詫び申し上げます。
+            </div>
+        </div>
+
+        <h2 class="section-title">4. มารยาทและกฎเหล็กการแชทธุรกิจผ่าน Slack, Teams และ LINE Works</h2>
+        <p style="margin-bottom: 20px;">
+            in ปัจจุบัน องค์กรญี่ปุ่นเริ่มเปลี่ยนมาใช้โปรแกรมแชทกันเยอะมากๆ ค่ะ แต่แชทธุรกิจก็ยังคงต้องการมารยาทที่แตกต่างจากแชทคุยเล่นกับเพื่อนสนิทอยู่ดีค่ะ ลองศึกษาและปฏิบัติตามกฎเหล็กเหล่านี้ดูนะคะ!
+        </p>
+
+        <div class="info-card">
+            <h4>💡 มารยาทสำคัญในการส่งแชทภาษาญี่ปุ่นที่ทำงาน</h4>
+            <ul style="padding-left: 20px; color: #ffffff;">
+                <li style="margin-bottom: 12px;"><strong>เริ่มต้นด้วย "お疲れ様です" (โอสึคาเรซามะเดส):</strong> ถึงแม้จะเป็นการแชทหาคน in ทีม ก็ต้องทักทายด้วยวลีนี้ก่อนเข้าเรื่องเสมอค่ะ ห้ามส่งทักแค่ "สวัสดี" หรือ "ดีจ้า" เฉยๆ เด็ดขาด</li>
+                <li style="margin-bottom: 12px;"><strong>ส่งข้อความให้จบ in บอลลูนเดียว (Single Message):</strong> หลีกเลี่ยงการกด Enter ส่งข้อความทีละคำหรือทีละประโยคสั้นๆ (เช่น ส่ง "คุณทานากะครับ" [Enter] "คือว่าผมอยากจะถาม..." [Enter]) เพราะจะทำให้โทรศัพท์ของเพื่อนร่วมงานสั่นเตือนรัวๆ จนน่ารำคาญค่ะ ให้พิมพ์ทุกอย่างยาวๆ แล้วส่ง in ครั้งเดียว</li>
+                <li style="margin-bottom: 12px;"><strong>การตอบรับอย่างมีมารยาท:</strong> เมื่อหัวหน้าส่งงานหรือแจ้งข่าวสาร ให้พิมพ์ตอบกลับว่า <strong>"承知いたしました" (Shōchi itashimashita - รับทราบและเข้าใจแล้วครับ)</strong> ซึ่งสุภาพกว่าคำว่า "了解しました" (Ryōkai shimashita) ที่ปกติเอาไว้ใช้คุยกับเพื่อนร่วมระดับหรือรุ่นน้องค่ะ</li>
+                <li style="margin-bottom: 12px;"><strong>ใช้ Emoji และ Reaction อย่างระมัดระวัง:</strong> บางบริษัทอนุญาตให้ใช้สติกเกอร์หรือกดอิโมจิหัวใจ/ไลก์ได้เพื่อความรวดเร็วและสร้างบรรยากาศที่ดี แต่สำหรับบริษัทสไตล์ดั้งเดิมมากๆ ควรหลีกเลี่ยงและเน้นพิมพ์ตอบกลับเป็นข้อความตัวหนังสือที่ถูกต้องดีที่สุดค่ะ</li>
+            </ul>
+        </div>
+
+        <!-- Dialogue Example -->
+        <h3 style="color: var(--highlight); margin: 35px 0 15px;">💬 ตัวอย่างบทสนทนาการส่งแชทธุรกิจ (Chat Sample)</h3>
+        <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid var(--card-border); border-radius: 12px; padding: 20px; margin-bottom: 40px;">
+            <p style="color: var(--highlight); font-weight: bold; margin-bottom: 15px;">สถานการณ์: แจ้งเรื่องขอลากิจกระทันหันเพราะป่วยกับหัวหน้างานผ่าน Slack</p>
+            <div style="margin-bottom: 15px; padding-left: 15px; border-left: 3px solid var(--primary);">
+                <strong style="color: #ffffff;">[เรา] พิมพ์ส่งหาหัวหน้า:</strong><br>
+                <span class="jp-text">木村部長、お疲れ様です。[ชื่อเรา]です。</span><br>
+                <span class="kana-text">Kimura-buchō, otsukaresama desu. [ชื่อเรา] desu.</span><br>
+                <span style="color: var(--text-secondary);">"หัวหน้าคิมูระครับ สวัสดีครับ ผม [ชื่อเรา] ครับ"</span><br>
+                <br>
+                <span class="jp-text">昨晩から高熱が出てしまい、今朝も熱が下がらないため、誠に勝手ながら本日はお休みをいただきたく存じます。</span><br>
+                <span style="color: var(--text-secondary);">"เมื่อคืนผมมีไข้สูง และเช้านี้ไข้ก็ยังไม่ลดลง จึงใคร่ขออนุญาตลางานในวันนี้ครับ"</span><br>
+                <br>
+                <span class="jp-text">なお、本日の業務である「〇〇の資料作成」につきましては、山田さんに共有し、急ぎの対応をお願いいたしました。</span><br>
+                <span style="color: var(--text-secondary);">"สำหรับงานจัดทำเอกสาร 〇〇 ในวันนี้ ผมได้แชร์และฝากให้คุณยามาดะช่วยดูแลต่อในกรณีเร่งด่วนเรียบร้อยแล้วครับ"</span><br>
+                <br>
+                <span class="jp-text">緊急のご連絡がございましたら、メールまたはこちらのチャットで対応可能です。ご迷惑をおかけし大変申し訳ございませんが、よろしくお願いいたします。</span><br>
+                <span style="color: var(--text-secondary);">"หากมีธุระด่วนสามารถติดต่อผมได้ทางอีเมลหรือช่องทางแชทนี้ครับ ต้องขออภัยที่สร้างความเดือดร้อนให้ในวันนี้ด้วยครับ"</span>
+            </div>
+        </div>
+
+        <h2 class="section-title">5. คำถามที่พบบ่อย (FAQ) เรื่องการพิมพ์ภาษาญี่ปุ่นสื่อสาร in ที่ทำงาน</h2>
+        
+        <div class="faq-item">
+            <div class="faq-q">Q: ในการส่งอีเมลธุรกิจ ควรตอบกลับภายในเวลากี่ชั่วโมง?</div>
+            <div class="faq-a">A: ตามกฎมารยาททั่วไปของญี่ปุ่น ควรตอบกลับอีเมลของลูกค้าภายใน <strong>24 ชั่วโมง</strong> หรือ in วันทำการเดียวกันค่ะ หากข้อมูลที่เขาต้องการยังเตรียมไม่เสร็จหรือต้องใช้เวลาตรวจสอบเพิ่ม ให้ส่งอีเมลสั้นๆ ไปแจ้งก่อนว่า "ได้รับเรื่องแล้วและกำลังตรวจสอบอยู่ จะแจ้งให้ทราบภายในวัน..." เพื่อความอุ่นใจของอีกฝ่ายค่ะ</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q: ประโยคลงท้าย "よろしくお願いいたします" มีกี่ระดับความสุภาพ?</div>
+            <div class="faq-a">A: วลีนี้สามารถอัปเกรดความสุภาพได้หลายระดับขึ้นอยู่กับว่าส่งให้ใครค่ะ:<br>
+            - <strong>よろしくお願いいたします (ทั่วไป):</strong> ใช้ส่งหาคน in บริษัท หรือลูกค้าทั่วไปที่ติดต่อกันประจำ<br>
+            - <strong>よろしくお願い申し上げます (สุภาพมาก):</strong> ใช้กับคู่ค้ารายใหญ่ ลูกค้าภายนอก หรือผู้บริหารระดับสูง<br>
+            - <strong>何卒よろしくお願い申し上げます (สุภาพสูงสุด):</strong> คำว่า 何卒 (Nanitzo) แปลว่า "อย่างยิ่ง / เป็นอย่างสูง" มักใช้ขอความร่วมมือหรือขอร้อง in เรื่องสำคัญๆ ค่ะ</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q: เราสามารถใช้คำช่วยภาษาพูด เช่น よ, ね, かな in แชทที่ทำงานได้หรือไม่?</div>
+            <div class="faq-a">A: ในกรณีแชทธุรกิจที่เป็นทางการ (Official Chat Room) หรือคุยกับหัวหน้าและลูกค้าภายนอก <strong>ห้ามใช้คำลงท้ายเหล่านี้เด็ดขาด</strong> ค่ะ เพราะจะให้ความรู้สึกเหมือนเราคุยเล่นและไร้มารยาท ให้ใช้คำสุภาพธรรมดา เช่น です, ます เสมอ แต่ถ้าเป็นการแชท in ช่องพูดคุยทั่วไป in ทีมของตัวเอง (เช่น ช่องคุยเล่น) หรือกับเพื่อนร่วมรุ่นที่สนิทกันจริงๆ อาจอนุญาตให้ใช้ได้ตามวัฒนธรรมของแต่ละบริษัทค่ะ</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q: การทำสำเนา (CC) in อีเมลธุรกิจของญี่ปุ่นมีกฎพิเศษอะไรบ้าง?</div>
+            <div class="faq-a">A: หากเราส่งอีเมลที่มีคนถูก CC อยู่ด้วย เวลาตอบกลับ (Reply) ให้เลือก <strong>"ตอบกลับทุกคน (Reply All)"</strong> เสมอ เพื่อให้การสื่อสาร in ทีมและของฝั่งลูกค้าไม่ขาดตอนค่ะ และ in บรรทัดแรกของการทักทายผู้รับ หากมีคนอื่นเกี่ยวข้องอย่างเป็นทางการ อาจพิมพ์ว่า "〇〇様（CC：〇〇様）" เพื่อยืนยันว่าเรารับรู้การมีตัวตนของทุกคน in อีเมลฉบับนี้ด้วยค่ะ</div>
+        </div>
+
+        <div class="related-links">
+            <h3>📚 คอร์สเรียนและบทความภาษาญี่ปุ่นที่เกี่ยวข้อง</h3>
+            <div class="links-grid">
+                <a href="japan-business-manners-keigo-vocabulary" class="link-card">
+                    <strong>ภาษาญี่ปุ่นการทำงานและเคโกะ</strong><br>
+                    เรียนรู้ภาษาสุภาพ ระบบมารยาท และการไหว้ในที่ทำงานญี่ปุ่น
+                </a>
+                <a href="japan-job-interview-japanese-vocabulary" class="link-card">
+                    <strong>準備面接</strong><br>
+                    คำศัพท์ วิธีตอบคำถาม และกฎการเคาะประตูห้องสัมภาษณ์
+                </a>
+                <a href="japan-resume-writing-cv-japanese-vocabulary" class="link-card">
+                    <strong>คู่มือเขียนเรซูเมภาษาญี่ปุ่น</strong><br>
+                    ตัวอย่างประโยคแนะนำตัวและแรงจูงใจในการทำงานเพื่อยื่นบริษัทญี่ปุ่น
+                </a>
+                <a href="japan-living-survival-japanese-vocabulary" class="link-card">
+                    <strong>ภาษาญี่ปุ่นเพื่อชีวิตในญี่ปุ่น</strong><br>
+                    คำศัพท์และทักษะเอาตัวรอดสำหรับคนไทยที่เพิ่งย้ายไปใช้ชีวิตที่ญี่ปุ่น
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 YUI & YUTO センセ. สงวนลิขสิทธิ์ทั้งหมด</p>
+        <p style="margin-top: 10px;">
+            <a href="/">หน้าหลัก</a> | 
+            <a href="hub">คอร์สเรียนทั้งหมด</a> | 
+            <a href="sitemap">แผนผังเว็บไซต์ (Sitemap)</a> |
+            <a href="privacy-policy">นโยบายความเป็นส่วนตัว</a>
+        </p>
+    </footer>
+
+    <!-- Dynamic Ad Banner -->
+    <script>
+    (function() {
+      function initAdBanner() {
+        var path = window.location.pathname.toLowerCase();
+        if (path === '/' || path === '/index.html' || path.indexOf('play') !== -1 || path.indexOf('index') !== -1) {
+          return; 
+        }
+        
+        var isMobile = window.innerWidth <= 768;
+        var klookWidget = '';
+        if (isMobile) {
+          klookWidget = '<ins class="klk-aff-widget" data-wid="115246" data-bgtype="Shinkansen" data-adid="1305318" data-lang="th" data-prod="banner" data-width="468" data-height="60"><a href="//www.klook.com/?aid=">Klook.com</a></ins>';
+        } else {
+          klookWidget = '<ins class="klk-aff-widget" data-wid="115246" data-height="340px" data-adid="1305242" data-lang="th" data-prod="search_vertical" data-currency="THB"><a href="//www.klook.com/?aid=">Klook.com</a></ins>';
+        }
+
+        var adHtml = '<button id="close-ad-banner" style="position: absolute; top: -10px; left: -10px; background: #334155; border: 2px solid #0f172a; color: white; border-radius: 50%; width: 28px; height: 28px; font-size: 14px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 100000; box-shadow: 0 2px 5px rgba(0,0,0,0.3); padding: 0;">✕</button>' +
+                     '<div class="ad-text" style="font-size: 12px; color: #00e5ff; margin-bottom: 6px; font-weight: bold; font-family: \'Outfit\', \'Noto Sans Thai\', sans-serif; position: relative; z-index: 2; text-align: center;">เช็คราคาตั๋วไปญี่ปุ่นได้ที่นี่! ✈️</div>' +
+                     '<div class="klook-wrapper" style="width: 100%; display: flex; justify-content: center; position: relative;">' + klookWidget + '</div>';
+        
+        var adContainer = document.createElement('div');
+        adContainer.id = 'dynamic-sticky-ad-banner';
+        adContainer.innerHTML = adHtml;
+        
+        var style = document.createElement('style');
+        style.innerHTML = 
+          '#dynamic-sticky-ad-banner {' +
+          '  position: fixed;' +
+          '  right: 20px;' +
+          '  bottom: 20px;' +
+          '  z-index: 99999;' +
+          '  background: rgba(15, 23, 42, 0.95);' +
+          '  border: 1px solid rgba(255, 255, 255, 0.1);' +
+          '  border-radius: 12px;' +
+          '  padding: 10px;' +
+          '  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.5);' +
+          '  text-align: center;' +
+          '  display: flex;' +
+          '  flex-direction: column;' +
+          '  align-items: center;' +
+          '  width: 320px;' +
+          '  transform-origin: bottom right;' +
+          '  transform: scale(0.85);' +
+          '}' +
+          '#dynamic-sticky-ad-banner ins {' +
+          '  width: 100%;' +
+          '}' +
+          '@media (max-width: 768px) {' +
+          '  #dynamic-sticky-ad-banner {' +
+          '    bottom: 75px;' +
+          '    right: 5px;' +
+          '    left: 5px;' +
+          '    width: calc(100% - 10px);' +
+          '    border-radius: 12px;' +
+          '    transform: none;' +
+          '    flex-direction: column;' +
+          '    align-items: center;' +
+          '    height: auto;' +
+          '    padding: 10px 5px 5px;' +
+          '  }' +
+          '  #dynamic-sticky-ad-banner .ad-text {' +
+          '    margin: 0 0 6px 0 !important;' +
+          '    font-size: 12px !important;' + 
+          '    text-align: center;' +
+          '    width: 100%;' +
+          '  }' +
+          '  .klook-wrapper {' +
+          '    width: 100% !important;' + 
+          '    height: 42px;' +
+          '    position: relative;' +
+          '    overflow: hidden;' +
+          '  }' +
+          '  .klook-wrapper ins {' +
+          '    position: absolute;' +
+          '    top: 0;' +
+          '    left: 50%;' +
+          '    width: 468px !important;' +
+          '    transform: translateX(-50%) scale(0.7);' +
+          '    transform-origin: top center;' +
+          '    display: block;' +
+          '  }' +
+          '  #close-ad-banner {' +
+          '    top: -10px !important;' +
+          '    left: -5px !important;' +
+          '    width: 28px !important;' +
+          '    height: 28px !important;' +
+          '    font-size: 14px !important;' +
+          '  }' +
+          '}' +
+          '#close-ad-banner:hover { background: #475569 !important; }';
+        
+        document.head.appendChild(style);
+        document.body.appendChild(adContainer);
+        
+        var closeBtn = document.getElementById('close-ad-banner');
+        if (closeBtn) {
+          closeBtn.addEventListener('click', function() {
+            adContainer.style.display = 'none';
+          });
+        }
+        
+        (function (d, sc, u) {
+          var s = d.createElement(sc),
+            p = d.getElementsByTagName(sc)[0];
+          s.type = "text/javascript";
+          s.async = true;
+          s.src = u;
+          p.parentNode.insertBefore(s, p);
+        })(
+          document,
+          "script",
+          "https://affiliate.klook.com/widget/fetch-iframe-init.js"
+        );
+      }
+      
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initAdBanner);
+      } else {
+        initAdBanner();
+      }
+    })();
+    </script>
+</body>
+</html>

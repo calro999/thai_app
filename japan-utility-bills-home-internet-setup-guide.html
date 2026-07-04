@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="date" content="2026/07/05">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือสัญญาอินเทอร์เน็ตและชำระค่าสาธารณูปโภคในญี่ปุ่น | ใช้ชีวิตในญี่ปุ่น | JLPT Gyaru</title>
+    <link rel="canonical" href="https://jlpt.yui-yuto.com/japan-utility-bills-home-internet-setup-guide">
+    <link rel="icon" type="image/jpeg" href="images/icon_jlpt.webp">
+    <link rel="apple-touch-icon" href="images/icon_jlpt.webp">
+    <meta name="description" content="คู่มืออธิบายขั้นตอนการขอเปิดและชำระค่าน้ำ ค่าไฟ ค่าแก๊ส (การยืนยันเปิดแก๊ส) ในญี่ปุ่น พร้อมวิธีเลือกและทำสัญญาอินเทอร์เน็ตบ้าน (光回線) แบบเข้าใจง่ายสำหรับคนไทย">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://jlpt.yui-yuto.com/japan-utility-bills-home-internet-setup-guide">
+    <meta property="og:title" content="คู่มือสัญญาอินเทอร์เน็ตและชำระค่าสาธารณูปโภคในญี่ปุ่น | ใช้ชีวิตในญี่ปุ่น | JLPT Gyaru">
+    <meta property="og:description" content="ขั้นตอนการเริ่มใช้น้ำ ไฟ แก๊ส และเทคนิคสัญญาอินเทอร์เน็ตบ้านในญี่ปุ่น สำหรับนักเรียนไทยและคนทำงานใหม่">
+    <meta property="og:image" content="images/ogp_jlpt.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://jlpt.yui-yuto.com/japan-utility-bills-home-internet-setup-guide">
+    <meta property="twitter:title" content="คู่มือสัญญาอินเทอร์เน็ตและชำระค่าสาธารณูปโภคในญี่ปุ่น | JLPT Gyaru">
+    <meta property="twitter:description" content="คู่มือเอาตัวรอดสำหรับคนไทยในญี่ปุ่น วิธีจัดการสาธารณูปโภคพื้นฐานและการติดตั้งอินเทอร์เน็ต">
+    <meta property="twitter:image" content="images/ogp_jlpt.webp">
+
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&family=Outfit:wght@400;600;800&family=Noto+Sans+Thai:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #0b192c;
+            --container-bg: #1e3e62;
+            --primary: #00adb5;
+            --primary-hover: #393e46;
+            --accent: #eee;
+            --highlight: #00fff5;
+            --text-primary: #ffffff;
+            --text-secondary: #aad8d3;
+            --card-bg: rgba(0, 173, 181, 0.15);
+            --card-border: rgba(0, 255, 245, 0.3);
+            --font-main: 'Kanit', 'Noto Sans Thai', sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-main);
+            line-height: 1.8;
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            background: rgba(11, 25, 44, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--card-border);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span { color: #fff; }
+
+        .header-btn {
+            background: linear-gradient(135deg, var(--primary), #008891);
+            color: white;
+            padding: 8px 18px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 173, 181, 0.4);
+        }
+
+        .header-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 173, 181, 0.6);
+        }
+
+        .hero {
+            padding: 140px 5% 60px;
+            text-align: center;
+            background: radial-gradient(circle at center, rgba(0, 173, 181, 0.2) 0%, rgba(11, 25, 44, 1) 70%);
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            color: var(--highlight);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #ffffff;
+            text-shadow: 0 0 20px rgba(0, 255, 245, 0.3);
+            line-height: 1.4;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px 80px;
+        }
+
+        .intro-section {
+            background: var(--container-bg);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 40px;
+            border: 1px solid var(--card-border);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .intro-text {
+            font-size: 1.15rem;
+            color: #ffffff;
+            line-height: 1.9;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--highlight);
+            margin: 50px 0 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .vocab-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0 40px;
+            background: var(--container-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+        }
+
+        .vocab-table th {
+            background: var(--primary);
+            color: #ffffff;
+            padding: 16px;
+            text-align: left;
+            font-size: 1.05rem;
+        }
+
+        .vocab-table td {
+            padding: 16px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            color: #ffffff;
+        }
+
+        .vocab-table tr:hover {
+            background: rgba(0, 173, 181, 0.1);
+        }
+
+        .jp-text {
+            font-weight: 700;
+            color: var(--highlight);
+            font-size: 1.1rem;
+        }
+
+        .kana-text {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .info-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid var(--primary);
+            padding: 25px;
+            border-radius: 0 12px 12px 0;
+            margin: 30px 0;
+        }
+
+        .info-card h4 {
+            color: var(--highlight);
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .dialogue-box {
+            background: #0f172a;
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px 0 40px;
+        }
+
+        .dialogue-turn {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .dialogue-turn:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .speaker {
+            font-weight: bold;
+            color: var(--highlight);
+            margin-bottom: 5px;
+            font-size: 1rem;
+        }
+
+        .speaker-jp {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .speaker-th {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .faq-q {
+            font-weight: 700;
+            color: var(--highlight);
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .faq-a {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .related-links {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .related-links h3 {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 25px;
+        }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .link-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 20px;
+            text-decoration: none;
+            color: #ffffff;
+            transition: all 0.3s ease;
+        }
+
+        .link-card:hover {
+            transform: translateY(-3px);
+            background: rgba(0, 173, 181, 0.25);
+            box-shadow: 0 5px 15px rgba(0, 173, 181, 0.2);
+        }
+
+        .link-card strong {
+            display: block;
+            color: var(--highlight);
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+        }
+
+        .link-card br + text {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        footer {
+            background: #0b192c;
+            border-top: 1px solid var(--card-border);
+            padding: 40px 5%;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+
+        footer a:hover {
+            color: var(--highlight);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            .container { padding: 20px 15px; }
+            .section-title { font-size: 1.4rem; }
+            .links-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CCYNPFD7PR"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-CCYNPFD7PR');
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <link rel="manifest" href="/manifest.json">
+</head>
+<body>
+
+    <header>
+        <a href="/" class="logo">
+            JLPT <span>Gyaru</span>
+        </a>
+        <a href="hub" class="header-btn">คอร์สทั้งหมด</a>
+    </header>
+
+    <div class="hero">
+        <span class="hero-tag">Living in Japan</span>
+        <h1>คู่มือสัญญาอินเทอร์เน็ตและจัดการค่าสาธารณูปโภค<br>ย้ายเข้าบ้านใหม่ในญี่ปุ่นทำอย่างไรบ้าง?</h1>
+        <p>สรุปขั้นตอนการเปิดใช้น้ำ ไฟ แก๊ส และติดตั้งอินเทอร์เน็ตบ้าน (光回線) แบบละเอียด พร้อมตัวอย่างใบชำระเงินและการสื่อสารเอาตัวรอด</p>
+    </div>
+
+    <div class="container">
+        <div class="intro-section">
+            <p class="intro-text">
+                สวัสดีค่ะทุกคน! ยินดีต้อนรับเข้าสู่ชีวิตการเริ่มอยู่อาศัยในญี่ปุ่นกับ YUI & YUTO เซนเซ นะคะ! สำหรับเพื่อนๆ คนไทยที่กำลังจะย้ายมาเรียนต่อ มาทำงาน หรือย้ายอพาร์ตเมนต์ใหม่ในประเทศญี่ปุ่น เรื่องแรกสุดที่ต้องเผชิญและชวนให้ปวดหัวไม่น้อยก็คือ <strong>"การติดต่อเปิดระบบสาธารณูปโภคพื้นฐานและการ契約อินเทอร์เน็ต"</strong> ค่ะ! ที่ญี่ปุ่นนั้น เมื่อเราเซ็นสัญญาเช่าห้องพักเสร็จสิ้น เราจะได้รับห้องว่างเปล่าที่ไม่มีทั้งค่าน้ำ ค่าไฟ และค่าแก๊สเปิดทิ้งไว้ให้เรานะคะ เราต้องเป็นคนติดต่อดำเนินเรื่องหาผู้ให้บริการด้วยตนเองทั้งหมดค่ะ! ยิ่งไปกว่านั้น เรื่องของ "แก๊ส" ยังมีวัฒนธรรมเฉพาะตัวที่ต้องนัดเจ้าหน้าที่มาเปิดแก๊สต่อหน้าเราเท่านั้นอีกด้วยค่ะ และที่ขาดไม่ได้เลยสำหรับการเรียนหรือทำงานก็คืออินเทอร์เน็ตบ้าน (Hikari Kaisen) ที่ขั้นตอนซับซ้อนและใช้เวลารอคิวนานเป็นเดือนเลยล่ะค่ะ ในบทความยาวนี้ เซนเซจะมาบอกเล่าทริคการจดจำและเปิดใช้งานแบบทีละสเต็ป เพื่อให้ชีวิตใหม่ในญี่ปุ่นราบรื่นสุดๆ กันค่ะ!
+            </p>
+        </div>
+
+        <h2 class="section-title">1. ขั้นตอนการเปิดใช้งานระบบสาธารณูปโภค (น้ำ ไฟ แก๊ส)</h2>
+        <p style="margin-bottom: 20px;">
+            เมื่อย้ายเข้าห้องใหม่ในญี่ปุ่น ควรรีบติดต่อดำเนินการล่วงหน้าอย่างน้อย 1-2 สัปดาห์ก่อนวันย้ายเข้าจริงนะคะ โดยเฉพาะอย่างยิ่งแก๊สและน้ำร้อนค่ะ ลองมาดูรายละเอียดของแต่ละระบบกันเลยค่ะ
+        </p>
+
+        <div class="info-card">
+            <h4>⚡ ไฟฟ้า (電気 - Denki)</h4>
+            <p style="margin-bottom: 10px; color: #ffffff;">
+                การเริ่มใช้ไฟฟ้าในญี่ปุ่นในอดีตมักใช้กับบริษัทประจำภูมิภาค (เช่น TEPCO ในโตเกียว หรือ KEPCO ในโอซาก้า) แต่ปัจจุบันมีการเปิดเสรีตลาดไฟฟ้า ทำให้เราเลือกผู้ให้บริการรายอื่นที่ให้แพ็กเกจคุ้มค่ากว่าได้ค่ะ 
+            </p>
+            <ul style="padding-left: 20px; color: #ffffff; margin-bottom: 15px;">
+                <li><strong>วิธีเปิดใช้:</strong> สามารถกรอกเอกสารออนไลน์ผ่านเว็บไซต์ของบริษัทไฟฟ้า หรือโทรศัพท์แจ้งวันย้ายเข้าล่วงหน้าได้เลยค่ะ</li>
+                <li><strong>ในวันแรกที่เข้าห้อง:</strong> ให้ไปที่ตู้เบรกเกอร์ (Breaker box) ของห้อง ซึ่งมักจะอยู่แถวๆ เหนือประตูทางเข้าหรือในห้องน้ำ แล้วผลักสวิตช์ขึ้นทั้งหมด ไฟก็จะติดใช้งานได้ทันทีเลยค่ะ</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h4>💧 น้ำประปา (水道 - Suidō)</h4>
+            <p style="margin-bottom: 10px; color: #ffffff;">
+                น้ำประปาในญี่ปุ่นบริหารจัดการโดยสำนักงานการประปาของแต่ละเขตเทศบาลเมือง (水道局 - Suidōkyoku) ค่ะ
+            </p>
+            <ul style="padding-left: 20px; color: #ffffff; margin-bottom: 15px;">
+                <li><strong>วิธีเปิดใช้:</strong> มักจะมีโปสการ์ดสำหรับขอใช้น้ำห้อยอยู่ที่ก๊อกน้ำในห้องครัวหรืออยู่ในตู้จดหมาย ให้เรากรอกข้อมูลแล้วส่งไปรษณีย์คืน หรือจะเข้าไปลงทะเบียนผ่านเว็บไซต์ของการประปาประจำเมืองนั้นๆ ก็ได้ค่ะ</li>
+                <li><strong>ในวันแรกที่เข้าห้อง:</strong> เปิดวาล์วหลัก (元栓 - Motosen) ซึ่งปกติจะอยู่นอกห้องแถวๆ ทางเดินหรือในตู้เหล็กข้างประตูห้อง วาล์วจะเปิดมาให้แล้วในกรณีส่วนใหญ่ แต่ถ้าเปิดก๊อกแล้วน้ำไม่ไหล ให้ลองหมุนเปิดวาล์วนี้ดูนะคะ</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h4>🔥 แก๊ส (ガス - Gasu) - [สำคัญที่สุดและต้องมีพยาน!]</h4>
+            <p style="margin-bottom: 10px; color: #ffffff;">
+                แก๊สในญี่ปุ่นใช้สำหรับสองสิ่งหลักๆ คือ เตาทำอาหาร และระบบทำน้ำร้อนสำหรับอาบน้ำค่ะ หากไม่เปิดแก๊ส คุณจะไม่มีน้ำอุ่นสำหรับอาบนะคะ!
+            </p>
+            <ul style="padding-left: 20px; color: #ffffff;">
+                <li><strong>กฎการนัดเปิดแก๊ส (開栓立ち会い - Kaisen Tachiai):</strong> กฎความปลอดภัยของญี่ปุ่นกำหนดว่า <strong>"เจ้าหน้าที่ต้องเข้ามาตรวจสอบระบบแก๊สภายในห้องพักและเปิดเตาต่อหน้าผู้เช่า"</strong> เสมอค่ะ เราจึงต้องนัดวันและเวลากับทางบริษัทแก๊สล่วงหน้า และเราต้องอยู่รอที่ห้องในเวลานั้นเพื่อเซ็นเอกสารรับรองค่ะ ห้ามปล่อยให้ห้องว่างเด็ดขาด</li>
+                <li><strong>ประเภทของแก๊ส:</strong> ตรวจสอบกับเอเจนท์อพาร์ตเมนต์ให้แน่ใจว่าห้องของเราใช้แก๊สเมือง (Toshi Gas) หรือแก๊สถัง (LP Gas) เพราะเครื่องครัวเตาแก๊สที่เราจะซื้อต้องเลือกหัวให้ตรงกับระบบ ไม่อย่างนั้นอาจเกิดไฟไหม้หรือแก๊สรั่วได้ค่ะ</li>
+            </ul>
+        </div>
+
+        <h2 class="section-title">2. วิธีการชำระเงินค่าสาธารณูปโภค (และวิธีอ่านใบเสร็จ)</h2>
+        <p style="margin-bottom: 20px;">
+            เมื่อเปิดใช้แล้ว ในแต่ละเดือนเราจะได้รับบิลแจ้งหนี้ค่ะ วิธีการชำระเงินมีอยู่ 3 วิธีหลักๆ ซึ่งสะดวกรวดเร็วต่างกันไปดังนี้ค่ะ
+        </p>
+
+        <div class="info-card">
+            <h4>💳 3 ช่องทางหลักในการจ่ายเงินค่าสาธารณูปโภค</h4>
+            <ol style="padding-left: 20px; color: #ffffff;">
+                <li style="margin-bottom: 12px;"><strong>コンビニ払い (ชำระผ่านร้านสะดวกซื้อ):</strong> ยอดนิยมสำหรับคนเพิ่งย้ายไปญี่ปุ่นค่ะ บริษัทจะส่งกระดาษบิลแจ้งหนี้ที่มีบาร์โค้ดมาที่ตู้จดหมาย เราแค่ถือใบนี้ไปยื่นที่เคาน์เตอร์แคชเชียร์ 7-Eleven, Lawson, FamilyMart แล้วจ่ายด้วยเงินสดหรือแอปที่รองรับได้เลยค่ะ</li>
+                <li style="margin-bottom: 12px;"><strong>口座振替 (ตัดบัญชีธนาคารอัตโนมัติ):</strong> แนะนำสำหรับคนที่อยู่ยาวค่ะ เราสามารถส่งเอกสารขอยื่นตัดบัญชีไปที่ธนาคาร (เช่น Yucho Bank) ในแต่ละเดือนบิลก็จะถูกหักเงินไปโดยตรง ไม่ต้องกลัวลืมจ่ายจนโดนตัดน้ำตัดไฟค่ะ</li>
+                <li style="margin-bottom: 12px;"><strong>クレジットカード (ตัดบัตรเครดิต):</strong> ลงทะเบียนหมายเลขบัตรเครดิตไว้ผ่านระบบสมาชิกออนไลน์ของบริษัทสาธารณูปโภคนั้นๆ วิธีนี้ดีที่สุดสำหรับสะสมคะแนนบัตรเครดิตค่ะ</li>
+            </ol>
+        </div>
+
+        <h2 class="section-title">3. คำศัพท์เฉพาะทางภาษาญี่ปุ่นที่ต้องรู้ (Utility & Internet Vocab)</h2>
+        <p style="margin-bottom: 20px;">
+            วลีและคำศัพท์ด้านล่างนี้พบบ่อยมากบนเอกสารสัญญา ใบแจ้งหนี้ และตอนโทรศัพท์คุยกับคอลเซ็นเตอร์ค่ะ เซนเซคัดสรรเน้นๆ มาให้จดจำกันค่ะ
+        </p>
+
+        <table class="vocab-table">
+            <thead>
+                <tr>
+                    <th>คำศัพท์ภาษาญี่ปุ่น</th>
+                    <th>คำอ่าน (Romaji)</th>
+                    <th>ความหมายภาษาไทย</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="jp-text">検針票</td>
+                    <td class="kana-text">Kenshinyō</td>
+                    <td>ใบแจ้งปริมาณการใช้งาน / บิลค่าใช้จ่ายประจำเดือน</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">支払用紙</td>
+                    <td class="kana-text">Shiharai yōshi</td>
+                    <td>ใบชำระเงิน (บิลที่มีบาร์โค้ดสำหรับนำไปจ่ายที่สะดวกซื้อ)</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">開栓立ち会い</td>
+                    <td class="kana-text">Kaisen tachiai</td>
+                    <td>การมาเป็นพยานตอนเจ้าหน้าที่มาเปิดวาล์วระบบแก๊สที่ห้องพัก</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">元栓</td>
+                    <td class="kana-text">Motosen</td>
+                    <td>วาล์วหลักหรือวาล์วปิดเปิดก๊อกแก๊สหรือประปา</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">口座振替</td>
+                    <td class="kana-text">Kōza furikae</td>
+                    <td>การหักเงินผ่านบัญชีธนาคารอัตโนมัติ</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">光回線</td>
+                    <td class="kana-text">Hikari kaisen</td>
+                    <td>อินเทอร์เน็ตสายไฟเบอร์ออปติก (เน็ตบ้านความเร็วสูง)</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">工事費</td>
+                    <td class="kana-text">Kōji-hi</td>
+                    <td>ค่าแรงและค่าติดตั้งสายอินเทอร์เน็ต</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">解約金 / 違約金</td>
+                    <td class="kana-text">Kaiyaku-kin / Iyaku-kin</td>
+                    <td>ค่าปรับกรณีบอกเลิกสัญญาก่อนกำหนด (ค่าปรับยกเลิกสัญญาล่วงหน้า)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-title">4. เจาะลึกการทำสัญญาอินเทอร์เน็ตบ้าน (光回線 Hikari Kaisen)</h2>
+        <p style="margin-bottom: 20px;">
+            หากเพื่อนๆ เป็นคนที่ชอบเล่นเกมออนไลน์ ดูสตรีมมิ่ง 4K หรือต้องทำงานสายครีเอเตอร์/โปรแกรมเมอร์ เน็ตบ้านแบบสายไฟเบอร์ <strong>光回線 (Hikari Kaisen)</strong> ถือเป็นตัวเลือกเดียวที่ดีที่สุดค่ะ แต่ขั้นตอนบอกเลยว่ากินเวลานานมากค่ะ!
+        </p>
+
+        <div class="info-card">
+            <h4>💡 ขั้นตอนการทำเน็ตบ้านในญี่ปุ่น และสิ่งจำเป็นที่ต้องระวัง</h4>
+            <ol style="padding-left: 20px; color: #ffffff;">
+                <li style="margin-bottom: 12px;"><strong>เช็คว่าอพาร์ตเมนต์ติดตั้งสายหลักหรือยัง (Mansion Type vs. Family Type):</strong> ลองสอบถามเจ้าของห้องหรือนิติบุคคลก่อนนะคะว่าตึกของเรามีพอร์ต Hikari Kaisen ยี่ห้อไหนรองรับอยู่แล้วบ้าง (เช่น NTT, FLET'S, au Hikari, NURO Hikari) ถ้าตึกมีระบบของ NTT อยู่แล้ว การติดตั้งจะเร็วมากโดยไม่ต้องเจาะผนังห้องเพิ่มค่ะ</li>
+                <li style="margin-bottom: 12px;"><strong>เลือกผู้ให้บริการสาย (Line Provider) และตัวกลาง (ISP):</strong> ทุกวันนี้มักจะนิยมทำสัญญาควบคู่ไปแบบรวมแพ็กเกจ (เรียกว่า コラボ光 - Collabo Hikari) เช่น SoftBank Hikari, Docomo Hikari, Biglobe ซึ่งจะได้ส่วนลดค่าเน็ตหากใช้คู่กับซิมโทรศัพท์มือถือค่ายเดียวกันค่ะ</li>
+                <li style="margin-bottom: 12px;"><strong>จองวันติดตั้งสาย (工事日 - Kōjibi):</strong> เมื่อตกลงสัญญาเรียบร้อย บริษัทอินเทอร์เน็ตจะส่งวันนัดติดตั้งมาให้เรา ซึ่งมักจะต้องจองคิว <strong>ล่วงหน้า 3-6 สัปดาห์</strong> (ในช่วงฤดูย้ายบ้าน มีนาคม-เมษายน อาจรอคิวยาวนานถึง 2 เดือนได้เลยค่ะ!) ดังนั้นต้องจองคิวทันทีตั้งแต่รู้ไฟนอลวันย้ายเข้านะคะ</li>
+                <li style="margin-bottom: 12px;"><strong>ระวังสัญญาระยะยาว (縛り - Shibari):</strong> สัญญาเน็ตบ้านส่วนใหญ่มักผูกมัดระยะเวลา 2 ปี หรือ 3 ปีค่ะ หากเราต้องย้ายออกจากญี่ปุ่นกะทันหันก่อนครบสัญญา หรือต้องการย้ายห้องพัก เราจะต้องจ่ายค่าปรับยกเลิกสัญญา (違約金) เฉลี่ยตั้งแต่ 3,000 เยน ไปจนถึง 10,000 เยนเลยค่ะ รวมถึงถ้าพึ่งเซ็นสัญญาแล้วยกเลิก เราอาจต้องจ่ายค่าติดตั้งสายที่ยังค้างจ่ายเป็นงวดๆ ทั้งหมดในคราวเดียวด้วยค่ะ</li>
+            </ol>
+        </div>
+
+        <!-- Dialogue Example -->
+        <h3 style="color: var(--highlight); margin: 30px 0 15px;">💬 ตัวอย่างบทสนทนาที่ต้องใช้จริง (Dialogue Samples)</h3>
+        <div class="dialogue-box">
+            <!-- Scenario 1 -->
+            <div class="dialogue-turn">
+                <p style="color: var(--highlight); font-weight: bold; margin-bottom: 10px;">สถานการณ์ 1: จ่ายบิลค่าไฟเกินกำหนดเวลาที่เคาน์เตอร์เซเว่นอีเลฟเว่น</p>
+                <div class="speaker">[เรา]:</div>
+                <div class="speaker-jp">すみません、この用紙で支払いはできますか？期限が少し過ぎているのですが。</div>
+                <div class="speaker-th">"ขอโทษนะครับ จ่ายด้วยใบนี้ได้ไหมครับ? พอดีมันเลยกำหนดเวลามานิดหน่อยน่ะครับ"</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[พนักงานร้าน]:</div>
+                <div class="speaker-jp">確認しますね。…はい、バーコードが読み込めますので、このままお支払いいただけます。</div>
+                <div class="speaker-th">"ขอตรวจสอบก่อนนะครับ ... ครับ ยังสแกนบาร์โค้ดได้อยู่ สามารถจ่ายเงินตามปกติได้เลยครับ"</div>
+            </div>
+            
+            <hr style="border: 0; border-top: 1px solid rgba(255, 255, 255, 0.1); margin: 20px 0;">
+
+            <!-- Scenario 2 -->
+            <div class="dialogue-turn">
+                <p style="color: var(--highlight); font-weight: bold; margin-bottom: 10px;">สถานการณ์ 2: นัดวันเข้ามาเปิดแก๊ส (開栓立ち会い) ทางโทรศัพท์กับเจ้าหน้าที่คอลเซ็นเตอร์</p>
+                <div class="speaker">[เรา]:</div>
+                <div class="speaker-jp">引っ越しのため、ガスの開栓をお願いしたいのですが。</div>
+                <div class="speaker-th">"พอดีจะย้ายบ้านใหม่ เลยอยากรบกวนจองคิวเปิดระบบแก๊สหน่อยครับ"</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[เจ้าหน้าที่]:</div>
+                <div class="speaker-jp">承知いたしました。ご住所とお名前、そしてご希望の立ち会い日時を教えていただけますか。</div>
+                <div class="speaker-th">"รับทราบค่ะ ขอทราบที่อยู่ ชื่อผู้เช่า และวันเวลากลางวันที่ท่านสะดวกอยู่ห้องเป็นพยานด้วยค่ะ"</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[เรา]:</div>
+                <div class="speaker-jp">7月15日の午後2時から4時の間でお願いできますか。</div>
+                <div class="speaker-th">"เป็นวันที่ 15 กรกฎาคม ช่วงบ่ายสองโมงถึงบ่ายสี่โมงได้ไหมครับ"</div>
+            </div>
+        </div>
+
+        <h2 class="section-title">5. คำถามที่พบบ่อย (FAQ) เรื่องการจัดการบ้านในญี่ปุ่น</h2>
+        
+        <div class="faq-item">
+            <div class="faq-q">Q: ถ้าติดเน็ตบ้านไม่ได้ หรือรอคิวติดตั้งนานเกินไป มีทางเลือกอื่นไหม?</div>
+            <div class="faq-a">A: มีค่ะ! ถ้าห้องเช่าไม่อนุญาตให้เจาะผนัง หรือเราไม่อยากรอคิวนาน เพื่อนๆ สามารถเลือกใช้ <strong>ホームルーター (Home Router)</strong> หรือเน็ตไร้สายแบบตั้งโต๊ะเสียบปลั๊กไฟ (เช่น SoftBank Air หรือ docomo home 5G) ซึ่งใช้งานผ่านคลื่นสัญญาณมือถือได้ทันทีหลังได้เครื่องโดยไม่ต้องเจาะห้องค่ะ หรือจะเลือกเช่า Pocket Wi-Fi แบบรายเดือนก็สะดวกมากสำหรับการย้ายถิ่นฐานบ่อยๆ ค่ะ</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q: หากเราลืมจ่ายบิลค่าไฟหรือค่าน้ำ จะโดนตัดทันทีเลยไหม?</div>
+            <div class="faq-a">A: โดยทั่วไปบริษัทจะไม่ตัดกระแสไฟฟ้าหรือน้ำทันทีหลังจากเลยวันกำหนดจ่ายในบิลแรกค่ะ เขาจะส่งจดหมายเตือนครั้งสุดท้าย (督促状 - Tokusokujō) มาให้ที่บ้านล่วงหน้าอีกประมาณ 1-2 สัปดาห์ หากเรายังไม่ยอมไปชำระตามวันที่ระบุในจดหมายเตือนนั้น จึงจะเข้าสู่กระบวนการระงับการบริการชั่วคราวค่ะ ดังนั้นเมื่อได้รับใบเตือน ควรรีบไปจ่ายทันทีที่สะดวกซื้อนะคะ</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q: ช่วงฤดูหนาว ทำไมค่าแก๊สถึงแพงขึ้นกว่าปกติมากๆ?</div>
+            <div class="faq-a">A: เป็นเรื่องปกติของญี่ปุ่นเลยค่ะ! เพราะน้ำอุณหภูมิปกติในช่วงฤดูหนาวจะเย็นจัดมาก ระบบทำน้ำร้อนด้วยแก๊สจึงต้องทำงานหนักขึ้นและใช้แก๊สปริมาณมากกว่าเดิมถึง 2-3 เท่าเพื่อให้ได้อุณหภูมิน้ำอุ่นที่เท่าเดิมค่ะ แนะนำให้ปรับลดอุณหภูมิของเครื่องทำน้ำร้อนลงมาให้พอดี และใช้เวลาแช่อ่างอาบน้ำให้น้อยลง จะช่วยประหยัดเงินค่าแก๊สได้มากโขเลยค่ะ</div>
+        </div>
+
+        <div class="related-links">
+            <h3>📚 คอร์สเรียนและบทความภาษาญี่ปุ่นที่เกี่ยวข้อง</h3>
+            <div class="links-grid">
+                <a href="japan-apartment-renting-living-guide" class="link-card">
+                    <strong>คู่มือเช่าอพาร์ตเมนต์ญี่ปุ่น</strong><br>
+                    คำศัพท์สัญญาเช่า ค่าใช้จ่ายแรกเข้า และขั้นตอนหาห้องพักกับเอเจนท์
+                </a>
+                <a href="japan-city-hall-procedures-japanese-vocabulary" class="link-card">
+                    <strong>คู่มือติดต่อสำนักงานเขต</strong><br>
+                    การแจ้งย้ายที่อยู่ สมัครประกันสุขภาพแห่งชาติ และคัดสำเนาทะเบียนบ้าน
+                </a>
+                <a href="japan-salary-slip-taxes-pension-japanese-vocabulary" class="link-card">
+                    <strong>คู่มืออ่านสลิปเงินเดือนและภาษี</strong><br>
+                    ไขคำศัพท์สลิปเงินเดือน ภาษีท้องถิ่น และวิธีการยื่นขอเงินบำนาญคืน
+                </a>
+                <a href="japan-disaster-prevention-emergency-japanese-vocabulary" class="link-card">
+                    <strong>คู่มือป้องกันภัยพิบัติญี่ปุ่น</strong><br>
+                    เรียนรู้ประโยคเอาตัวรอดจากแผ่นดินไหวและสัญญาณเตือนภัยฉุกเฉิน
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 YUI & YUTO センセ. สงวนลิขสิทธิ์ทั้งหมด</p>
+        <p style="margin-top: 10px;">
+            <a href="/">หน้าหลัก</a> | 
+            <a href="hub">คอร์สเรียนทั้งหมด</a> | 
+            <a href="sitemap">แผนผังเว็บไซต์ (Sitemap)</a> |
+            <a href="privacy-policy">นโยบายความเป็นส่วนตัว</a>
+        </p>
+    </footer>
+
+    <!-- Dynamic Ad Banner -->
+    <script>
+    (function() {
+      function initAdBanner() {
+        var path = window.location.pathname.toLowerCase();
+        if (path === '/' || path === '/index.html' || path.indexOf('play') !== -1 || path.indexOf('index') !== -1) {
+          return; 
+        }
+        
+        var isMobile = window.innerWidth <= 768;
+        var klookWidget = '';
+        if (isMobile) {
+          klookWidget = '<ins class="klk-aff-widget" data-wid="115246" data-bgtype="Shinkansen" data-adid="1305318" data-lang="th" data-prod="banner" data-width="468" data-height="60"><a href="//www.klook.com/?aid=">Klook.com</a></ins>';
+        } else {
+          klookWidget = '<ins class="klk-aff-widget" data-wid="115246" data-height="340px" data-adid="1305242" data-lang="th" data-prod="search_vertical" data-currency="THB"><a href="//www.klook.com/?aid=">Klook.com</a></ins>';
+        }
+
+        var adHtml = '<button id="close-ad-banner" style="position: absolute; top: -10px; left: -10px; background: #334155; border: 2px solid #0f172a; color: white; border-radius: 50%; width: 28px; height: 28px; font-size: 14px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 100000; box-shadow: 0 2px 5px rgba(0,0,0,0.3); padding: 0;">✕</button>' +
+                     '<div class="ad-text" style="font-size: 12px; color: #00e5ff; margin-bottom: 6px; font-weight: bold; font-family: \'Outfit\', \'Noto Sans Thai\', sans-serif; position: relative; z-index: 2; text-align: center;">เช็คราคาตั๋วไปญี่ปุ่นได้ที่นี่! ✈️</div>' +
+                     '<div class="klook-wrapper" style="width: 100%; display: flex; justify-content: center; position: relative;">' + klookWidget + '</div>';
+        
+        var adContainer = document.createElement('div');
+        adContainer.id = 'dynamic-sticky-ad-banner';
+        adContainer.innerHTML = adHtml;
+        
+        var style = document.createElement('style');
+        style.innerHTML = 
+          '#dynamic-sticky-ad-banner {' +
+          '  position: fixed;' +
+          '  right: 20px;' +
+          '  bottom: 20px;' +
+          '  z-index: 99999;' +
+          '  background: rgba(15, 23, 42, 0.95);' +
+          '  border: 1px solid rgba(255, 255, 255, 0.1);' +
+          '  border-radius: 12px;' +
+          '  padding: 10px;' +
+          '  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.5);' +
+          '  text-align: center;' +
+          '  display: flex;' +
+          '  flex-direction: column;' +
+          '  align-items: center;' +
+          '  width: 320px;' +
+          '  transform-origin: bottom right;' +
+          '  transform: scale(0.85);' +
+          '}' +
+          '#dynamic-sticky-ad-banner ins {' +
+          '  width: 100%;' +
+          '}' +
+          '@media (max-width: 768px) {' +
+          '  #dynamic-sticky-ad-banner {' +
+          '    bottom: 75px;' +
+          '    right: 5px;' +
+          '    left: 5px;' +
+          '    width: calc(100% - 10px);' +
+          '    border-radius: 12px;' +
+          '    transform: none;' +
+          '    flex-direction: column;' +
+          '    align-items: center;' +
+          '    height: auto;' +
+          '    padding: 10px 5px 5px;' +
+          '  }' +
+          '  #dynamic-sticky-ad-banner .ad-text {' +
+          '    margin: 0 0 6px 0 !important;' +
+          '    font-size: 12px !important;' + 
+          '    text-align: center;' +
+          '    width: 100%;' +
+          '  }' +
+          '  .klook-wrapper {' +
+          '    width: 100% !important;' + 
+          '    height: 42px;' +
+          '    position: relative;' +
+          '    overflow: hidden;' +
+          '  }' +
+          '  .klook-wrapper ins {' +
+          '    position: absolute;' +
+          '    top: 0;' +
+          '    left: 50%;' +
+          '    width: 468px !important;' +
+          '    transform: translateX(-50%) scale(0.7);' +
+          '    transform-origin: top center;' +
+          '    display: block;' +
+          '  }' +
+          '  #close-ad-banner {' +
+          '    top: -10px !important;' +
+          '    left: -5px !important;' +
+          '    width: 28px !important;' +
+          '    height: 28px !important;' +
+          '    font-size: 14px !important;' +
+          '  }' +
+          '}' +
+          '#close-ad-banner:hover { background: #475569 !important; }';
+        
+        document.head.appendChild(style);
+        document.body.appendChild(adContainer);
+        
+        var closeBtn = document.getElementById('close-ad-banner');
+        if (closeBtn) {
+          closeBtn.addEventListener('click', function() {
+            adContainer.style.display = 'none';
+          });
+        }
+        
+        (function (d, sc, u) {
+          var s = d.createElement(sc),
+            p = d.getElementsByTagName(sc)[0];
+          s.type = "text/javascript";
+          s.async = true;
+          s.src = u;
+          p.parentNode.insertBefore(s, p);
+        })(
+          document,
+          "script",
+          "https://affiliate.klook.com/widget/fetch-iframe-init.js"
+        );
+      }
+      
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initAdBanner);
+      } else {
+        initAdBanner();
+      }
+    })();
+    </script>
+</body>
+</html>

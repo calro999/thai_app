@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="date" content="2026/07/05">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือการใช้คำตอบรับ (Aizuchi) และรีแอคชันภาษาญี่ปุ่น | ฝึกพูดภาษาญี่ปุ่นธรรมชาติ | JLPT Gyaru</title>
+    <link rel="canonical" href="https://jlpt.yui-yuto.com/jlpt-japanese-aizuchi-conversational-reactions">
+    <link rel="icon" type="image/jpeg" href="images/icon_jlpt.webp">
+    <link rel="apple-touch-icon" href="images/icon_jlpt.webp">
+    <meta name="description" content="คู่มือเรียนรู้การใช้ Aizuchi (การส่งเสียงตอบรับ) และคำแสดงปฏิกิริยา (Reaction) ในภาษาญี่ปุ่นเพื่อการสนทนาที่เป็นธรรมชาติเหมือนเจ้าของภาษา สำหรับคนไทยที่เรียน N5-N1">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://jlpt.yui-yuto.com/jlpt-japanese-aizuchi-conversational-reactions">
+    <meta property="og:title" content="คู่มือการใช้คำตอบรับ (Aizuchi) และรีแอคชันภาษาญี่ปุ่น | ฝึกพูดภาษาญี่ปุ่นธรรมชาติ | JLPT Gyaru">
+    <meta property="og:description" content="ฝึกพูดภาษาญี่ปุ่นให้ลื่นไหลเหมือนเจ้าของภาษาด้วยเทคนิคการใช้ Aizuchi (การตอบรับ) และการแสดงรีแอคชันอย่างถูกต้องในทุกสถานการณ์">
+    <meta property="og:image" content="images/ogp_jlpt.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://jlpt.yui-yuto.com/jlpt-japanese-aizuchi-conversational-reactions">
+    <meta property="twitter:title" content="คู่มือการใช้คำตอบรับ (Aizuchi) และรีแอคชันภาษาญี่ปุ่น | JLPT Gyaru">
+    <meta property="twitter:description" content="เทคนิคลับช่วยให้สนทนาภาษาญี่ปุ่นได้ลื่นไหล ไม่เดดแอร์ ด้วยการใช้คำตอบรับและคำอุทานอย่างมืออาชีพ">
+    <meta property="twitter:image" content="images/ogp_jlpt.webp">
+
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&family=Outfit:wght@400;600;800&family=Noto+Sans+Thai:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #0b192c;
+            --container-bg: #1e3e62;
+            --primary: #00adb5;
+            --primary-hover: #393e46;
+            --accent: #eee;
+            --highlight: #00fff5;
+            --text-primary: #ffffff;
+            --text-secondary: #aad8d3;
+            --card-bg: rgba(0, 173, 181, 0.15);
+            --card-border: rgba(0, 255, 245, 0.3);
+            --font-main: 'Kanit', 'Noto Sans Thai', sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-main);
+            line-height: 1.8;
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            background: rgba(11, 25, 44, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--card-border);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span { color: #fff; }
+
+        .header-btn {
+            background: linear-gradient(135deg, var(--primary), #008891);
+            color: white;
+            padding: 8px 18px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 173, 181, 0.4);
+        }
+
+        .header-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 173, 181, 0.6);
+        }
+
+        .hero {
+            padding: 140px 5% 60px;
+            text-align: center;
+            background: radial-gradient(circle at center, rgba(0, 173, 181, 0.2) 0%, rgba(11, 25, 44, 1) 70%);
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            color: var(--highlight);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #ffffff;
+            text-shadow: 0 0 20px rgba(0, 255, 245, 0.3);
+            line-height: 1.4;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px 80px;
+        }
+
+        .intro-section {
+            background: var(--container-bg);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 40px;
+            border: 1px solid var(--card-border);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .intro-text {
+            font-size: 1.15rem;
+            color: #ffffff;
+            line-height: 1.9;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--highlight);
+            margin: 50px 0 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .vocab-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0 40px;
+            background: var(--container-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+        }
+
+        .vocab-table th {
+            background: var(--primary);
+            color: #ffffff;
+            padding: 16px;
+            text-align: left;
+            font-size: 1.05rem;
+        }
+
+        .vocab-table td {
+            padding: 16px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            color: #ffffff;
+        }
+
+        .vocab-table tr:hover {
+            background: rgba(0, 173, 181, 0.1);
+        }
+
+        .jp-text {
+            font-weight: 700;
+            color: var(--highlight);
+            font-size: 1.1rem;
+        }
+
+        .kana-text {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .info-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid var(--primary);
+            padding: 25px;
+            border-radius: 0 12px 12px 0;
+            margin: 30px 0;
+        }
+
+        .info-card h4 {
+            color: var(--highlight);
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .dialogue-box {
+            background: #0f172a;
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px 0 40px;
+        }
+
+        .dialogue-turn {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .dialogue-turn:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .speaker {
+            font-weight: bold;
+            color: var(--highlight);
+            margin-bottom: 5px;
+            font-size: 1rem;
+        }
+
+        .speaker-jp {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .speaker-th {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .faq-q {
+            font-weight: 700;
+            color: var(--highlight);
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .faq-a {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .related-links {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .related-links h3 {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 25px;
+        }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .link-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 20px;
+            text-decoration: none;
+            color: #ffffff;
+            transition: all 0.3s ease;
+        }
+
+        .link-card:hover {
+            transform: translateY(-3px);
+            background: rgba(0, 173, 181, 0.25);
+            box-shadow: 0 5px 15px rgba(0, 173, 181, 0.2);
+        }
+
+        .link-card strong {
+            display: block;
+            color: var(--highlight);
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+        }
+
+        .link-card br + text {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        footer {
+            background: #0b192c;
+            border-top: 1px solid var(--card-border);
+            padding: 40px 5%;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+
+        footer a:hover {
+            color: var(--highlight);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            .container { padding: 20px 15px; }
+            .section-title { font-size: 1.4rem; }
+            .links-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CCYNPFD7PR"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-CCYNPFD7PR');
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <link rel="manifest" href="/manifest.json">
+</head>
+<body>
+
+    <header>
+        <a href="/" class="logo">
+            JLPT <span>Gyaru</span>
+        </a>
+        <a href="hub" class="header-btn">คอร์สทั้งหมด</a>
+    </header>
+
+    <div class="hero">
+        <span class="hero-tag">Conversational Japanese</span>
+        <h1>ศิลปะการใช้ Aizuchi (คำตอบรับ) และรีแอคชัน<br>คุยอย่างไรให้ดูใส่ใจและเป็นธรรมชาติเหมือนคนญี่ปุ่น</h1>
+        <p>ไขความลับวัฒนธรรมการพูดคุยที่คนญี่ปุ่นให้ความสำคัญที่สุด เรียนรู้วลีตอบรับเชิงรับ เชิงรุก และรีแอคชันยอดฮิตที่จะช่วยขจัดปัญหา "เดดแอร์" ในการสนทนา</p>
+    </div>
+
+    <div class="container">
+        <div class="intro-section">
+            <p class="intro-text">
+                สวัสดีค่ะเพื่อนๆ ยินดีต้อนรับเข้าสู่คอร์สพัฒนาทักษะการสนทนากับ YUI & YUTO เซนเซ อีกครั้งนะคะ! เคยเป็นกันไหมคะ? เวลาที่พูดคุยกับคนญี่ปุ่นแล้วจู่ๆ บรรยากาศก็เงียบกริบ หรือที่เรียกกันว่าเกิดอาการ "เดดแอร์" (Dead Air) หรือบางทีเราก็ฟังสิ่งที่เขาพูดเข้าใจนะ แต่ไม่รู้จะเออออหรือส่งเสียงตอบรับอย่างไรให้เหมาะสม จนทำให้คู่สนทนารู้สึกว่า "เอ๊ะ! เขาฟังเราอยู่หรือเปล่านะ?" หรือ "เขาไม่สนใจสิ่งที่เราพูดเหรอ?"... ปัญหานี้แก้ได้ด้วยการเข้าใจและฝึกฝนสิ่งที่มีชื่อว่า <strong>"Aizuchi" (相槌 - ไอซึจิ)</strong> หรือคำส่งเสียงตอบรับนั่นเองค่ะ! วัฒนธรรมการพูดคุยของคนญี่ปุ่นนั้น ฝ่ายผู้ฟังจะมีบทบาทสำคัญมากพอๆ กับผู้พูดเลยค่ะ การตอบรับอย่างมีจังหวะจะโคนและเหมาะสมจะทำให้คู่สนทนารู้สึกสบายใจและอยากเล่าเรื่องต่อ ในบทความนี้เซนเซจะมาเจาะลึกทุกเรื่องเกี่ยวกับ Aizuchi และคำแสดงปฏิกิริยา (Reaction) สรุปวลีที่ต้องรู้ และเทคนิคการใช้ในทุกระดับความสัมพันธ์ค่ะ!
+            </p>
+        </div>
+
+        <h2 class="section-title">1. Aizuchi (相槌) คืออะไร? ทำไมคนญี่ปุ่นถึงต้องขยันส่งเสียงตอบรับ?</h2>
+        <p style="margin-bottom: 20px;">
+            คำว่า <strong>相槌 (Aizuchi)</strong> มีที่มาจากคำว่า "ค้อนทุบเหล็ก" ในการตีดาบของช่างตีดาบญี่ปุ่นโบราณค่ะ ช่างตีดาบสองคนต้องสลับกันทุบเหล็กซ้ายขวาอย่างเป็นจังหวะที่พร้อมเพรียงกัน (ทุบ! โป๊ก! ทุบ! โป๊ก!) ดังนั้นในการคุยกันก็เช่นเดียวกันค่ะ เมื่อคนญี่ปุ่นพูดประโยคหนึ่งจบลง อีกฝ่ายก็ต้องเคาะส่งเสียงตอบรับกลับไปเพื่อส่งจังหวะในการพูดต่อไปค่ะ
+        </p>
+
+        <div class="info-card">
+            <h4>💡 ความสำคัญของ Aizuchi ในวัฒนธรรมญี่ปุ่น</h4>
+            <ul style="padding-left: 20px; color: #ffffff;">
+                <li style="margin-bottom: 12px;"><strong>เป็นการแสดงออกว่า "ฉันกำลังตั้งใจฟังคุณอยู่นะ":</strong> การเงียบเฉยๆ แม้ว่าจะเข้าใจเนื้อความทั้งหมด สำหรับคนญี่ปุ่นแล้วอาจถูกมองว่าเสียมารยาท หรือเย็นชาได้ค่ะ</li>
+                <li style="margin-bottom: 12px;"><strong>ช่วยรักษาความลื่นไหลของการสนทนา (Smooth Interaction):</strong> Aizuchi เปรียบเสมือนน้ำมันหล่อลื่นที่ช่วยขับเคลื่อนให้การคุยกันเป็นไปอย่างราบรื่น</li>
+                <li style="margin-bottom: 12px;"><strong>แสดงความสุภาพและเห็นอกเห็นใจ (Empathetic Listening):</strong> การใช้โทนเสียงและการเลือกคำตอบรับที่เข้ากับอารมณ์เรื่องที่คุย จะช่วยกระชับความสัมพันธ์ได้อย่างรวดเร็วค่ะ</li>
+            </ul>
+        </div>
+
+        <h2 class="section-title">2. ตารางเจาะลึกคำตอบรับ Aizuchi 4 กลุ่มหลัก (จำง่ายนำไปใช้ได้ทันที)</h2>
+        <p style="margin-bottom: 20px;">
+            Aizuchi สามารถแบ่งออกเป็นหลายกลุ่มตามสถานการณ์และระดับความสัมพันธ์ของคู่สนทนาค่ะ มาศึกษาจากตารางสรุปคำศัพท์นี้กันเลยค่ะ
+        </p>
+
+        <table class="vocab-table">
+            <thead>
+                <tr>
+                    <th>คำศัพท์ / วลี Aizuchi</th>
+                    <th>คำอ่าน (Romaji)</th>
+                    <th>ความหมาย / โทนเสียงและการใช้งาน</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="jp-text">はい / ええ</td>
+                    <td class="kana-text">Hai / Ee</td>
+                    <td>ครับ/ค่ะ | ใช้ทั่วไปในการรับคำแบบสุภาพ (ええ จะให้ความรู้สึกลื่นไหลขึ้นเล็กน้อย)</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">うん</td>
+                    <td class="kana-text">Un</td>
+                    <td>อืม / ใช่ | ใช้ตอบรับกับเพื่อน รุ่นน้อง หรือคนในครอบครัวแบบเป็นกันเอง</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">そうですね</td>
+                    <td class="kana-text">Sō desu ne</td>
+                    <td>นั่นสิเนอะ / ใช่เลยครับ | ใช้เมื่อเห็นพ้องด้วยกับความเห็นของคู่สนทนา</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">たしかに</td>
+                    <td class="kana-text">Tashikani</td>
+                    <td>จริงด้วย / จริงแท้แน่นอน | แสดงความเห็นด้วยอย่างแรงกล้ากับข้อเท็จจริง</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">なるほど / なるほどですね</td>
+                    <td class="kana-text">Naruhodo / Naruhodo desu ne</td>
+                    <td>อย่างนี้นี่เอง | ใช้แสดงว่าเข้าใจเหตุผล (ระวัง! ห้ามใช้คำนี้เด็ดขาดกับหัวหน้าหรือผู้ใหญ่)</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">本当ですか / マジで？</td>
+                    <td class="kana-text">Hontō desu ka / Maji de?</td>
+                    <td>จริงเหรอครับ / จริงดิ? | ใช้เมื่อได้รับรู้เรื่องที่น่าตกใจหรือเรื่องแปลกใหม่</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">そうですか</td>
+                    <td class="kana-text">Sō desu ka</td>
+                    <td>อย่างนั้นเหรอครับ (โทนเสียงตกลง) / อ๋อ เหรอกครับ (รับรู้เรื่องใหม่)</td>
+                </tr>
+                <tr>
+                    <td class="jp-text">へえー</td>
+                    <td class="kana-text">Hee~</td>
+                    <td>โห / อื้อหือ | ใช้ส่งเสียงแสดงความประหลาดใจหรือประทับใจ ลากเสียงยาว</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-title">3. สถานการณ์จำลองและตัวอย่างบทสนทนาจริง (Dialogue Samples)</h2>
+        <p style="margin-bottom: 20px;">
+            เพื่อให้เห็นภาพชัดเจน เราลองมาดูบทสนทนาเปรียบเทียบในสถานการณ์จริง 3 รูปแบบกันค่ะ ว่าความสัมพันธ์แบบต่างๆ นั้นใช้คำตอบรับและรีแอคชันแตกต่างกันอย่างไร
+        </p>
+
+        <!-- Dialogue 1: Casual friends -->
+        <h3 style="color: var(--highlight); margin: 30px 0 15px;">① บทสนทนาแบบกันเองระหว่างเพื่อนสนิท (Casual Style)</h3>
+        <div class="dialogue-box">
+            <div class="dialogue-turn">
+                <div class="speaker">[เคนจิ]:</div>
+                <div class="speaker-jp">昨日、渋谷に新しくできたラーメン屋に行ったんだけどさ。</div>
+                <div class="speaker-th">"เมื่อวานนี้ ฉันลองไปร้านราเม็งที่เพิ่งเปิดใหม่ที่ชิบูยะมาล่ะ"</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[ยิว (เรา)]:</div>
+                <div class="speaker-jp">うん、どうだった？</div>
+                <div class="speaker-th">"อืมม แล้วเป็นไงบ้าง?" (ใช้ Un แทนการพยักหน้ารับรู้)</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[เคนจิ]:</div>
+                <div class="speaker-jp">めっちゃ並んでて、結局1時間も待ったんだよ。</div>
+                <div class="speaker-th">"คิวยาวสุดๆ สรุปว่าต้องยืนรอตั้งชั่วโมงนึงแน่ะ"</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[ยิว (เรา)]:</div>
+                <div class="speaker-jp">えー！マジで？1時間はきついね。</div>
+                <div class="speaker-th">"เอ๋! จริงดิ? ชั่วโมงนึงนี่ไม่ไหวนะ เหนื่อยแย่เลย" (รีแอคชันตกใจพร้อมแสดงความเห็นอกเห็นใจ)</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[เคนจิ]:</div>
+                <div class="speaker-jp">でもさ、スープが濃厚で待った甲斐があったよ！</div>
+                <div class="speaker-th">"แต่ว่านะ น้ำซุปมันเข้มข้นคุ้มค่ากับที่รอเลยล่ะ!"</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[ยิว (เรา)]:</div>
+                <div class="speaker-jp">へえー、そうなんだ！今度私も行ってみようかな。</div>
+                <div class="speaker-th">"โห จริงเหรอ! ไว้คราวหลังฉันลองไปดูบ้างดีกว่า" (ใช้ Hee แสดงความสนใจร่วม)</div>
+            </div>
+        </div>
+
+        <!-- Dialogue 2: Part-time job -->
+        <h3 style="color: var(--highlight); margin: 30px 0 15px;">② บทสนทนาระดับสุภาพในที่ทำงานพาร์ทไทม์ (Polite Work Style)</h3>
+        <div class="dialogue-box">
+            <div class="dialogue-turn">
+                <div class="speaker">[ผู้จัดการร้าน (Tenchō)]:</div>
+                <div class="speaker-jp">ユイさん、今日のお客さんの予約だけど、18時に6名入ってるからね。</div>
+                <div class="speaker-th">"คุณยุ้ยครับ สำหรับคิวจองของลูกค้าวันนี้ ตอนหกโมงเย็นจะมีเข้ามา 6 ท่านนะครับ"</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[ยุ้ย (เรา)]:</div>
+                <div class="speaker-jp">はい、かしこまりました。テーブルは奥の席ですか？</div>
+                <div class="speaker-th">"ค่ะ รับทราบค่ะ ใช้โต๊ะด้านในสุดหรือเปล่าคะ?" (ใช้ Hai และ Kashikomarimashita แทนความเคารพ)</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[ผู้จัดการร้าน (Tenchō)]:</div>
+                <div class="speaker-jp">そうそう。コース料理だから、ドリンクの注文は早めに聞いておいてね。</div>
+                <div class="speaker-th">"ใช่ๆ เนื่องจากเป็นคอร์สเมนู รบกวนช่วยเข้าไปรับออเดอร์เครื่องดื่มให้เร็วหน่อยนะ"</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[ยุ้ย (เรา)]:</div>
+                <div class="speaker-jp">承知いたしました。準備しておきます。</div>
+                <div class="speaker-th">"รับทราบค่ะ จะเตรียมการไว้ให้เรียบร้อยค่ะ" (ใช้ Shōchi itashimashita สื่อถึงความพร้อมในการทำงาน)</div>
+            </div>
+        </div>
+
+        <!-- Dialogue 3: Business setting (IMPORTANT Keigo rule) -->
+        <h3 style="color: var(--highlight); margin: 30px 0 15px;">③ บทสนทนาธุรกิจกับลูกค้าภายนอก (Business Keigo Style)</h3>
+        <div class="dialogue-box">
+            <div class="dialogue-turn">
+                <div class="speaker">[ลูกค้า (Tanaka-sama)]:</div>
+                <div class="speaker-jp">弊社のアプリですが、最近東南アジアでのユーザーが急増しておりまして。</div>
+                <div class="speaker-th">"แอปพลิเคชันของบริษัทเรา ช่วงนี้มีจำนวนผู้ใช้งานในเอเชียตะวันออกเฉียงใต้เพิ่มขึ้นอย่างรวดเร็วเลยครับ"</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[พนักงาน (เรา)]:</div>
+                <div class="speaker-jp">さようでございますか！それは素晴らしいお話ですね。</div>
+                <div class="speaker-th">"เป็นอย่างนั้นหรือครับ! เป็นเรื่องราวที่ยอดเยี่ยมมากเลยนะครับ" (ใช้ Sayō de gozaimasu ka ซึ่งสุภาพกว่า Sō desu ka)</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[ลูกค้า (Tanaka-sama)]:</div>
+                <div class="speaker-jp">ええ、ですので、タイ語でのサポート対応を早急に強化したいと考えているんです。</div>
+                <div class="speaker-th">"ครับ ดังนั้นเราจึงคิดว่าต้องการจะรีบเสริมความแข็งแกร่งด้านการบริการซัพพอร์ตภาษาไทยโดยเร็วที่สุดครับ"</div>
+            </div>
+            <div class="dialogue-turn">
+                <div class="speaker">[พนักงาน (เรา)]:</div>
+                <div class="speaker-jp">おっしゃる通りですね。タイ市場での成長スピードを考えますと、早期の言語ローカライズが不可欠かと存じます。</div>
+                <div class="speaker-th">"เป็นจริงอย่างที่ท่านกล่าวเลยครับ หากพิจารณาถึงความเร็วในการเติบโตในตลาดไทยแล้ว คิดว่าการแปลเป็นภาษาท้องถิ่นโดยเร็วเป็นเรื่องที่เลี่ยงไม่ได้ครับ" (ใช้ Ossharu tōri desu ne แทนการบอกว่าเห็นชอบอย่างสุภาพสูงสุด)</div>
+            </div>
+        </div>
+
+        <h2 class="section-title">4. กฎเหล็กและข้อห้ามเด็ดขาดในการใช้ Aizuchi ในที่ทำงานญี่ปุ่น</h2>
+        <p style="margin-bottom: 20px;">
+            ภาษาญี่ปุ่นมีความละเอียดอ่อนมากเกี่ยวกับการใช้คำตอบรับตามสถานะทางสังคมค่ะ มีคำยอดฮิตบางคำที่ห้ามใช้กับหัวหน้าหรือผู้อาวุโสกว่าเพราะจะดูเหมือนการ "ตัดสิน" หรือ "พูดจาข้ามหน้าข้ามตา" ค่ะ
+        </p>
+
+        <div class="info-card">
+            <h4>⚠️ ข้อระวังที่ต้องจำเป็นขึ้นใจ</h4>
+            <ul style="padding-left: 20px; color: #ffffff;">
+                <li style="margin-bottom: 15px;"><strong>คำว่า なるほど (Naruhodo) ห้ามใช้กับผู้ใหญ่:</strong> คนไทยมักสับสนบ่อยๆ เพราะเห็นในอนิเมะใช้กันบ่อย แต่คำนี้มีนัยแฝงว่า "ฉันขอประเมินความเห็นของคุณ...อืม สมเหตุสมผลดี" จึงถือว่าเสียมารยาทหากใช้กับหัวหน้าหรือลูกค้าค่ะ ให้เปลี่ยนไปใช้คำว่า <strong>"おっしゃる通りです" (อย่างที่ท่านกล่าวเลยค่ะ)</strong> หรือ <strong>"大変勉強になります" (ได้ความรู้และเป็นประโยชน์มากเลยค่ะ)</strong> แทนค่ะ</li>
+                <li style="margin-bottom: 15px;"><strong>ห้ามใช้ "了解しました" (Ryōkai shimashita) กับลูกค้า:</strong> คำนี้เหมาะสำหรับการใช้คุยระหว่างคนทำงานระดับเดียวกัน หรือหัวหน้าพูดกับลูกน้องค่ะ สำหรับลูกค้าหรือผู้บริหารระดับสูง ต้องใช้คำว่า <strong>"かしこまりました" (Kashikomarimashita)</strong> หรือ <strong>"承知いたしました" (Shōchi itashimashita)</strong> เท่านั้นค่ะ</li>
+                <li style="margin-bottom: 15px;"><strong>อย่าพยักหน้าถี่จนเกินไป (Over-nodding):</strong> แม้การพยักหน้ารับคำ (Aizuchi) จะดี แต่ถ้าพยักหน้ารัวๆ ไปพร้อมๆ กับพูดว่า "はい、はい、はい" (ไฮ่ ไฮ่ ไฮ่) สามครั้งติดกัน จะทำให้คนญี่ปุ่นรู้สึกว่าเรา "รำคาญ" หรือตอบส่งๆ เพื่อให้จบเรื่องค่ะ ให้พยักหน้าทีละครั้งอย่างเนิบนาบและจริงใจจะดีกว่าค่ะ</li>
+            </ul>
+        </div>
+
+        <h2 class="section-title">5. คำถามที่พบบ่อย (FAQ) เรื่องการสนทนาและการตอบรับ</h2>
+        
+        <div class="faq-item">
+            <div class="faq-q">Q: ถ้าคู่สนทนาชาวญี่ปุ่นหยุดพูดระหว่างประโยค เราควรใส่ Aizuchi ทันทีเลยไหม?</div>
+            <div class="faq-a">A: แนะนำให้ประเมินจังหวะการเว้นวรรค (Mano - 間) ของเขาค่ะ คนญี่ปุ่นมักจะพูดประโยคยาวๆ โดยเว้นช่วงหายใจเป็นจุดๆ การใส่ Aizuchi สั้นๆ เบาๆ เช่น "はい" หรือการพยักหน้าเบาๆ จะเป็นการช่วยให้เขาพูดต่อได้ง่ายขึ้นค่ะ แต่ต้องระวังอย่าให้เสียงของเราดังจนไปขัดจังหวะคำพูดถัดไปของเขาเป็นอันขาดนะคะ</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q: ในช่วงที่คุยโทรศัพท์ การทำ Aizuchi ต่างจากการคุยต่อหน้าอย่างไร?</div>
+            <div class="faq-a">A: สำคัญมากเลยค่ะ! เวลาคุยโทรศัพท์คู่สนทนาจะไม่เห็นหน้าและภาษากายของเรา ดังนั้นการขยับพยักหน้าจึงไม่มีผลค่ะ เราต้องปรับมาส่งเสียงตอบรับที่เป็นคำพูด <strong>"บ่อยขึ้นกว่าปกติเล็กน้อย"</strong> และใช้เสียงที่มีระดับคีย์สูงขึ้น (โทนเสียงสว่างสดใส) เพื่อให้อีกฝ่ายรู้ว่าสัญญาณโทรศัพท์ไม่ได้ขาดหาย และเรายังคงตั้งใจฟังเขาอยู่อย่างต่อเนื่องค่ะ</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q: มีคำตอบรับแบบไหนที่ช่วยแสดงความกังวลหรือเป็นห่วงได้บ้าง?</div>
+            <div class="faq-a">A: เมื่ออีกฝ่ายเล่าเรื่องเศร้าหรือความลำบาก เช่น ป่วย ทำของหาย หรือเจองานหิน ให้ใช้ Aizuchi แนวเห็นใจดังนี้ค่ะ:<br>
+            - <strong>それは大変ですね (Sore wa taihen desu ne):</strong> "แย่เลยนะคะ / ลำบากแย่เลยนะคะ" (ระดับสุภาพ)<br>
+            - <strong>大丈夫ですか (Daijōbu desu ka):</strong> "เป็นอะไรไหมคะ / ไหวไหมคะ"<br>
+            - <strong>それはショックですね (Sore wa shokku desu ne):</strong> "ช็อกแย่เลยนะคะ / ช็อกน่าดูเลยเนอะ" (คุยกับเพื่อน)</div>
+        </div>
+
+        <div class="related-links">
+            <h3>📚 คอร์スเรียนและบทความภาษาญี่ปุ่นที่เกี่ยวข้อง</h3>
+            <div class="links-grid">
+                <a href="jlpt-japanese-conversation" class="link-card">
+                    <strong>ฝึกพูดแบบฉบับสาวแกล</strong><br>
+                    เรียนรู้วิธีสนทนาที่เป็นธรรมชาติ สำนวนสแลง และภาษาวัยรุ่น
+                </a>
+                <a href="japan-common-mistakes-japanese-pronunciation" class="link-card">
+                    <strong>10 จุดผิดพลาดภาษาญี่ปุ่นยอดฮิต</strong><br>
+                    วิเคราะห์ไวยากรณ์ที่มักเขียนและออกเสียงผิดสำหรับคนไทย พร้อมวิธีแก้ไข
+                </a>
+                <a href="japan-business-manners-keigo-vocabulary" class="link-card">
+                    <strong>มารยาทธุรกิจและคำสุภาพ</strong><br>
+                    คู่มือมารยาทการทำงานในบริษัทญี่ปุ่นและคำศัพท์ Keigo ที่คน N3-N1 ต้องรู้
+                </a>
+                <a href="japan-love-dating-japanese-vocabulary" class="link-card">
+                    <strong>ภาษาญี่ปุ่นความรักและเดต</strong><br>
+                    ประโยคบอกรัก วลีจีบคนญี่ปุ่น วัฒนธรรมความสัมพันธ์แบบวัยรุ่นญี่ปุ่น
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 YUI & YUTO センセ. สงวนลิขสิทธิ์ทั้งหมด</p>
+        <p style="margin-top: 10px;">
+            <a href="/">หน้าหลัก</a> | 
+            <a href="hub">คอร์สเรียนทั้งหมด</a> | 
+            <a href="sitemap">แผนผังเว็บไซต์ (Sitemap)</a> |
+            <a href="privacy-policy">นโยบายความเป็นส่วนตัว</a>
+        </p>
+    </footer>
+
+    <!-- Dynamic Ad Banner -->
+    <script>
+    (function() {
+      function initAdBanner() {
+        var path = window.location.pathname.toLowerCase();
+        if (path === '/' || path === '/index.html' || path.indexOf('play') !== -1 || path.indexOf('index') !== -1) {
+          return; 
+        }
+        
+        var isMobile = window.innerWidth <= 768;
+        var klookWidget = '';
+        if (isMobile) {
+          klookWidget = '<ins class="klk-aff-widget" data-wid="115246" data-bgtype="Shinkansen" data-adid="1305318" data-lang="th" data-prod="banner" data-width="468" data-height="60"><a href="//www.klook.com/?aid=">Klook.com</a></ins>';
+        } else {
+          klookWidget = '<ins class="klk-aff-widget" data-wid="115246" data-height="340px" data-adid="1305242" data-lang="th" data-prod="search_vertical" data-currency="THB"><a href="//www.klook.com/?aid=">Klook.com</a></ins>';
+        }
+
+        var adHtml = '<button id="close-ad-banner" style="position: absolute; top: -10px; left: -10px; background: #334155; border: 2px solid #0f172a; color: white; border-radius: 50%; width: 28px; height: 28px; font-size: 14px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 100000; box-shadow: 0 2px 5px rgba(0,0,0,0.3); padding: 0;">✕</button>' +
+                     '<div class="ad-text" style="font-size: 12px; color: #00e5ff; margin-bottom: 6px; font-weight: bold; font-family: \'Outfit\', \'Noto Sans Thai\', sans-serif; position: relative; z-index: 2; text-align: center;">เช็คราคาตั๋วไปญี่ปุ่นได้ที่นี่! ✈️</div>' +
+                     '<div class="klook-wrapper" style="width: 100%; display: flex; justify-content: center; position: relative;">' + klookWidget + '</div>';
+        
+        var adContainer = document.createElement('div');
+        adContainer.id = 'dynamic-sticky-ad-banner';
+        adContainer.innerHTML = adHtml;
+        
+        var style = document.createElement('style');
+        style.innerHTML = 
+          '#dynamic-sticky-ad-banner {' +
+          '  position: fixed;' +
+          '  right: 20px;' +
+          '  bottom: 20px;' +
+          '  z-index: 99999;' +
+          '  background: rgba(15, 23, 42, 0.95);' +
+          '  border: 1px solid rgba(255, 255, 255, 0.1);' +
+          '  border-radius: 12px;' +
+          '  padding: 10px;' +
+          '  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.5);' +
+          '  text-align: center;' +
+          '  display: flex;' +
+          '  flex-direction: column;' +
+          '  align-items: center;' +
+          '  width: 320px;' +
+          '  transform-origin: bottom right;' +
+          '  transform: scale(0.85);' +
+          '}' +
+          '#dynamic-sticky-ad-banner ins {' +
+          '  width: 100%;' +
+          '}' +
+          '@media (max-width: 768px) {' +
+          '  #dynamic-sticky-ad-banner {' +
+          '    bottom: 75px;' +
+          '    right: 5px;' +
+          '    left: 5px;' +
+          '    width: calc(100% - 10px);' +
+          '    border-radius: 12px;' +
+          '    transform: none;' +
+          '    flex-direction: column;' +
+          '    align-items: center;' +
+          '    height: auto;' +
+          '    padding: 10px 5px 5px;' +
+          '  }' +
+          '  #dynamic-sticky-ad-banner .ad-text {' +
+          '    margin: 0 0 6px 0 !important;' +
+          '    font-size: 12px !important;' + 
+          '    text-align: center;' +
+          '    width: 100%;' +
+          '  }' +
+          '  .klook-wrapper {' +
+          '    width: 100% !important;' + 
+          '    height: 42px;' +
+          '    position: relative;' +
+          '    overflow: hidden;' +
+          '  }' +
+          '  .klook-wrapper ins {' +
+          '    position: absolute;' +
+          '    top: 0;' +
+          '    left: 50%;' +
+          '    width: 468px !important;' +
+          '    transform: translateX(-50%) scale(0.7);' +
+          '    transform-origin: top center;' +
+          '    display: block;' +
+          '  }' +
+          '  #close-ad-banner {' +
+          '    top: -10px !important;' +
+          '    left: -5px !important;' +
+          '    width: 28px !important;' +
+          '    height: 28px !important;' +
+          '    font-size: 14px !important;' +
+          '  }' +
+          '}' +
+          '#close-ad-banner:hover { background: #475569 !important; }';
+        
+        document.head.appendChild(style);
+        document.body.appendChild(adContainer);
+        
+        var closeBtn = document.getElementById('close-ad-banner');
+        if (closeBtn) {
+          closeBtn.addEventListener('click', function() {
+            adContainer.style.display = 'none';
+          });
+        }
+        
+        (function (d, sc, u) {
+          var s = d.createElement(sc),
+            p = d.getElementsByTagName(sc)[0];
+          s.type = "text/javascript";
+          s.async = true;
+          s.src = u;
+          p.parentNode.insertBefore(s, p);
+        })(
+          document,
+          "script",
+          "https://affiliate.klook.com/widget/fetch-iframe-init.js"
+        );
+      }
+      
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initAdBanner);
+      } else {
+        initAdBanner();
+      }
+    })();
+    </script>
+</body>
+</html>
