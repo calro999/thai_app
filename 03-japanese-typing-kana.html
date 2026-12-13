@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>พิมพ์ภาษาญี่ปุ่นไม่เป็นเลย เริ่มจากโรมันจิยังไงให้ออกมาเป็นคานะและคันจิ</title>
+    <meta name="description"
+        content="วิธีพิมพ์ภาษาญี่ปุ่นด้วยแป้นพิมพ์ธรรมดา ตั้งแต่ฮิรางานะ 46 ตัว คาตาคานะคำทับศัพท์ กฎตัวเล็กและเสียงยาว ไปจนถึงการตั้งค่า IME บน Windows Mac และมือถือ พร้อมประโยคฝึกพิมพ์ 12 ประโยค">
+    
+
+    <link rel="canonical" href="https://jlpt.yui-yuto.com/03-japanese-typing-kana">
+    <link rel="icon" type="image/jpeg" href="images/icon_jlpt.webp">
+    <link rel="apple-touch-icon" href="images/icon_jlpt.webp">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://jlpt.yui-yuto.com/03-japanese-typing-kana">
+    <meta property="og:title" content="พิมพ์ภาษาญี่ปุ่นไม่เป็นเลย เริ่มจากโรมันจิยังไงให้ออกมาเป็นคานะและคันจิ">
+    <meta property="og:description"
+        content="วิธีพิมพ์ภาษาญี่ปุ่นด้วยแป้นพิมพ์ธรรมดา ตั้งแต่ฮิรางานะ 46 ตัว คาตาคานะคำทับศัพท์ กฎตัวเล็กและเสียงยาว ไปจนถึงการตั้งค่า IME บน Windows Mac และมือถือ พร้อมประโยคฝึกพิมพ์ 12 ประโยค">
+    
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="คำศัพท์ญี่ปุ่นเรื่องอาหาร | ครบจบในหน้าเดียว">
+    
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CCYNPFD7PR"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-CCYNPFD7PR');
+    </script>
+    <!-- Vercel -->
+    
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&family=Mitr:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #ff9800;
+            /* Orange tone for food */
+            --secondary: #f57c00;
+            --accent: #ffb74d;
+            --bg: #1a1005;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --grad: linear-gradient(135deg, #ff9800, #ff5722);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Kanit', sans-serif;
+            background: var(--bg);
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -10%;
+            width: 120%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 152, 0, 0.15) 0%, transparent 70%);
+            z-index: -1;
+        }
+
+        .badge {
+            background: var(--grad);
+            color: #fff;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        h1 {
+            font-family: 'Mitr', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 20px;
+            background: var(--grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-decoration: none;
+        }
+
+        .intro {
+            font-size: 1.2rem;
+            color: #ffe0b2;
+            max-width: 800px;
+            margin: 0 auto 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .course-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 152, 0, 0.15);
+            border-radius: 20px;
+            padding: 30px;
+            transition: 0.3s;
+            text-decoration: none;
+            color: inherit;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .course-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--primary);
+            box-shadow: 0 10px 30px rgba(255, 152, 0, 0.2);
+        }
+
+        .card-emoji {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .card-title {
+            font-family: 'Mitr', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #ffcc80;
+        }
+
+        .card-desc {
+            color: #fff3e0;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .card-btn {
+            background: var(--grad);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .seo-content {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: 60px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .seo-content h2 {
+            font-family: 'Mitr', sans-serif;
+            color: #ffcc80;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+
+        .seo-content p {
+            color: #fff3e0;
+            margin-bottom: 15px;
+        }
+
+        .tag-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .tag {
+            background: rgba(255, 152, 0, 0.15);
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 0.82rem;
+            color: #ffcc80;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #bcaaa4;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #ffcc80;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        @media(max-width: 600px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+<link rel="manifest" href="/manifest.json">
+
+
+
+</head>
+<body>
+<header><div class="badge">YUI &amp; YUTO เซนเซ</div></header>
+<main><article>
+<p>อัปเดตล่าสุด: 2026-12-13</p><h1>พิมพ์ภาษาญี่ปุ่นไม่เป็นเลย เริ่มจากโรมันจิยังไงให้ออกมาเป็นคานะและคันจิ</h1>
+<p>คนไทยจำนวนมากคิดว่าต้องซื้อคีย์บอร์ดญี่ปุ่นถึงจะพิมพ์ภาษาญี่ปุ่นได้ ทั้งที่ความจริงคือใช้แป้นพิมพ์อังกฤษเดิม พิมพ์เสียงด้วยตัวอักษรโรมัน แล้วให้ระบบแปลงเป็นฮิรางานะ จากนั้นกด Space เพื่อเลือกคันจิ วิธีนี้เรียกว่าโรมันจิอินพุต และเป็นวิธีที่คนญี่ปุ่นส่วนใหญ่ใช้บนคอมพิวเตอร์เช่นกัน หน้านี้ไล่ตั้งแต่ตัวอักษรพื้นฐานไปจนถึงจุดที่มือใหม่พิมพ์ผิดบ่อยที่สุด คือตัวเล็ก っ เสียงยาว และคำช่วยที่พิมพ์ไม่ตรงเสียง</p>
+<nav aria-label="สารบัญ"><h2>สารบัญ</h2><ul><li><a href="#hiragana">ฮิรางานะ 46 ตัว: พิมพ์โรมันจิอะไรได้ตัวไหน</a></li><li><a href="#dakuten">เสียงขุ่นและเสียงผสมที่พิมพ์ผิดบ่อย</a></li><li><a href="#katakana">คาตาคานะในคำทับศัพท์ที่เจอทุกวัน</a></li><li><a href="#special">ตัวเล็ก เสียงยาว และตัวปิดพยางค์ ん</a></li><li><a href="#punct">คำช่วยที่พิมพ์ไม่ตรงเสียงและเครื่องหมายญี่ปุ่น</a></li><li><a href="#device">ตั้งค่าแป้นพิมพ์ญี่ปุ่นบนอุปกรณ์ของคุณ</a></li><li><a href="#drill">ประโยคฝึกพิมพ์สิบสองประโยคที่ใช้ได้จริง</a></li><li><a href="#faq">คำถามที่คนเรียนถามบ่อย</a></li></ul></nav>
+<section id="hiragana"><h2>ฮิรางานะ 46 ตัว: พิมพ์โรมันจิอะไรได้ตัวไหน</h2><p>ตารางนี้คือหัวใจของการพิมพ์ทั้งหมด ฝึกพิมพ์คำตัวอย่างของแต่ละตัว ไม่ใช่แค่อ่านผ่านตา เพราะนิ้วต้องจำลำดับตัวอักษร</p><table><thead><tr><th>รายการ / ภาษาญี่ปุ่น</th><th>คำอ่านหรือขอบเขต</th><th>ภาษาไทย / สิ่งที่ทำได้</th><th>จุดที่ต้องระวังเฉพาะรายการนี้</th></tr></thead><tbody><tr><td>あ</td><td>a</td><td>อะ</td><td>ตัวอย่าง: あさ (asa) เช้า</td></tr>
+<tr><td>い</td><td>i</td><td>อิ</td><td>ตัวอย่าง: いぬ (inu) สุนัข</td></tr>
+<tr><td>う</td><td>u</td><td>อุ</td><td>ตัวอย่าง: うみ (umi) ทะเล</td></tr>
+<tr><td>え</td><td>e</td><td>เอะ</td><td>ตัวอย่าง: えき (eki) สถานี</td></tr>
+<tr><td>お</td><td>o</td><td>โอะ</td><td>ตัวอย่าง: おちゃ (ocha) ชา</td></tr>
+<tr><td>か</td><td>ka</td><td>คะ</td><td>ตัวอย่าง: かさ (kasa) ร่ม</td></tr>
+<tr><td>き</td><td>ki</td><td>คิ</td><td>ตัวอย่าง: きのう (kinou) เมื่อวาน</td></tr>
+<tr><td>く</td><td>ku</td><td>คุ</td><td>ตัวอย่าง: くつ (kutsu) รองเท้า</td></tr>
+<tr><td>け</td><td>ke</td><td>เคะ</td><td>ตัวอย่าง: けさ (kesa) เช้านี้</td></tr>
+<tr><td>こ</td><td>ko</td><td>โคะ</td><td>ตัวอย่าง: ここ (koko) ที่นี่</td></tr>
+<tr><td>さ</td><td>sa</td><td>ซะ</td><td>ตัวอย่าง: さくら (sakura) ซากุระ</td></tr>
+<tr><td>し</td><td>shi</td><td>ชิ</td><td>ตัวอย่าง: しごと (shigoto) งาน พิมพ์ shi ไม่ใช่ si ในโรมันจิเฮปเบิร์น</td></tr>
+<tr><td>す</td><td>su</td><td>ซุ</td><td>ตัวอย่าง: すし (sushi) ซูชิ</td></tr>
+<tr><td>せ</td><td>se</td><td>เซะ</td><td>ตัวอย่าง: せんせい (sensei) ครู</td></tr>
+<tr><td>そ</td><td>so</td><td>โซะ</td><td>ตัวอย่าง: そら (sora) ท้องฟ้า</td></tr>
+<tr><td>た</td><td>ta</td><td>ทะ</td><td>ตัวอย่าง: たべもの (tabemono) อาหาร</td></tr>
+<tr><td>ち</td><td>chi</td><td>ชิ</td><td>ตัวอย่าง: ちかてつ (chikatetsu) รถไฟใต้ดิน พิมพ์ chi</td></tr>
+<tr><td>つ</td><td>tsu</td><td>ซึ</td><td>ตัวอย่าง: つき (tsuki) พระจันทร์ พิมพ์ tsu</td></tr>
+<tr><td>て</td><td>te</td><td>เทะ</td><td>ตัวอย่าง: てがみ (tegami) จดหมาย</td></tr>
+<tr><td>と</td><td>to</td><td>โทะ</td><td>ตัวอย่าง: ともだち (tomodachi) เพื่อน</td></tr>
+<tr><td>な</td><td>na</td><td>นะ</td><td>ตัวอย่าง: なまえ (namae) ชื่อ</td></tr>
+<tr><td>に</td><td>ni</td><td>นิ</td><td>ตัวอย่าง: にほん (nihon) ญี่ปุ่น</td></tr>
+<tr><td>ぬ</td><td>nu</td><td>นุ</td><td>ตัวอย่าง: ぬの (nuno) ผ้า</td></tr>
+<tr><td>ね</td><td>ne</td><td>เนะ</td><td>ตัวอย่าง: ねこ (neko) แมว</td></tr>
+<tr><td>の</td><td>no</td><td>โนะ</td><td>ตัวอย่าง: のりもの (norimono) ยานพาหนะ</td></tr>
+<tr><td>は</td><td>ha</td><td>ฮะ</td><td>ตัวอย่าง: はな (hana) ดอกไม้ แต่เป็นคำช่วยอ่าน วะ</td></tr>
+<tr><td>ひ</td><td>hi</td><td>ฮิ</td><td>ตัวอย่าง: ひと (hito) คน</td></tr>
+<tr><td>ふ</td><td>fu</td><td>ฟุ</td><td>ตัวอย่าง: ふゆ (fuyu) ฤดูหนาว พิมพ์ fu</td></tr>
+<tr><td>へ</td><td>he</td><td>เฮะ</td><td>ตัวอย่าง: へや (heya) ห้อง แต่เป็นคำช่วยอ่าน เอะ</td></tr>
+<tr><td>ほ</td><td>ho</td><td>โฮะ</td><td>ตัวอย่าง: ほん (hon) หนังสือ</td></tr>
+<tr><td>ま</td><td>ma</td><td>มะ</td><td>ตัวอย่าง: まち (machi) เมือง</td></tr>
+<tr><td>み</td><td>mi</td><td>มิ</td><td>ตัวอย่าง: みず (mizu) น้ำ</td></tr>
+<tr><td>む</td><td>mu</td><td>มุ</td><td>ตัวอย่าง: むし (mushi) แมลง</td></tr>
+<tr><td>め</td><td>me</td><td>เมะ</td><td>ตัวอย่าง: めがね (megane) แว่นตา</td></tr>
+<tr><td>も</td><td>mo</td><td>โมะ</td><td>ตัวอย่าง: もの (mono) สิ่งของ</td></tr>
+<tr><td>や</td><td>ya</td><td>ยะ</td><td>ตัวอย่าง: やま (yama) ภูเขา</td></tr>
+<tr><td>ゆ</td><td>yu</td><td>ยุ</td><td>ตัวอย่าง: ゆき (yuki) หิมะ</td></tr>
+<tr><td>よ</td><td>yo</td><td>โยะ</td><td>ตัวอย่าง: よる (yoru) กลางคืน</td></tr>
+<tr><td>ら</td><td>ra</td><td>ระ</td><td>ตัวอย่าง: らいねん (rainen) ปีหน้า เสียง ร เบากว่าไทย</td></tr>
+<tr><td>り</td><td>ri</td><td>ริ</td><td>ตัวอย่าง: りょこう (ryokou) การเดินทาง</td></tr>
+<tr><td>る</td><td>ru</td><td>รุ</td><td>ตัวอย่าง: るす (rusu) ไม่อยู่บ้าน</td></tr>
+<tr><td>れ</td><td>re</td><td>เระ</td><td>ตัวอย่าง: れんしゅう (renshuu) การฝึก</td></tr>
+<tr><td>ろ</td><td>ro</td><td>โระ</td><td>ตัวอย่าง: ろく (roku) หก</td></tr>
+<tr><td>わ</td><td>wa</td><td>วะ</td><td>ตัวอย่าง: わたし (watashi) ฉัน</td></tr>
+<tr><td>を</td><td>wo</td><td>โอะ</td><td>ตัวอย่าง: ほんを よむ (hon wo yomu) อ่านหนังสือ พิมพ์ wo</td></tr>
+<tr><td>ん</td><td>n</td><td>อึน</td><td>ตัวอย่าง: ほん (hon) หนังสือ ตัวปิดท้ายพยางค์</td></tr>
+</tbody></table></section>
+<section id="dakuten"><h2>เสียงขุ่นและเสียงผสมที่พิมพ์ผิดบ่อย</h2><p>จุดสองจุดและวงกลมเล็กเปลี่ยนเสียงทั้งตัว ส่วนเสียงผสมอย่าง しゃ เป็นพยางค์เดียว ไม่ใช่สองพยางค์แยกกัน</p><table><thead><tr><th>รายการ / ภาษาญี่ปุ่น</th><th>คำอ่านหรือขอบเขต</th><th>ภาษาไทย / สิ่งที่ทำได้</th><th>จุดที่ต้องระวังเฉพาะรายการนี้</th></tr></thead><tbody><tr><td>がっこう</td><td>gakkou</td><td>โรงเรียน</td><td>มี っ ตัวเล็ก ต้องพิมพ์ kk สองตัว</td></tr>
+<tr><td>ぎんこう</td><td>ginkou</td><td>ธนาคาร</td><td>ん หน้า k พิมพ์ n ตัวเดียวก็ได้เสียง ง</td></tr>
+<tr><td>ざっし</td><td>zasshi</td><td>นิตยสาร</td><td>っ หน้า shi พิมพ์ sshi</td></tr>
+<tr><td>じかん</td><td>jikan</td><td>เวลา</td><td>じ พิมพ์ ji เสียงใกล้ จิ</td></tr>
+<tr><td>ずっと</td><td>zutto</td><td>ตลอดเวลา</td><td>っ หน้า to พิมพ์ tto</td></tr>
+<tr><td>でんしゃ</td><td>densha</td><td>รถไฟ</td><td>しゃ เป็นเสียงเดียว พิมพ์ sha</td></tr>
+<tr><td>ぢ</td><td>di</td><td>จิ (ตัวแยกจาก じ)</td><td>ぢ พบน้อย ใช้ในคำอย่าง ちぢむ พิมพ์ di</td></tr>
+<tr><td>づ</td><td>du</td><td>ซุ (ตัวแยกจาก ず)</td><td>づ พบใน つづく พิมพ์ du</td></tr>
+<tr><td>ばしょ</td><td>basho</td><td>สถานที่</td><td>しょ พิมพ์ sho ไม่ใช่ shiyo</td></tr>
+<tr><td>ぱん</td><td>pan</td><td>ขนมปัง</td><td>ぱ มีวงกลมเล็ก เสียง ปะ ต่างจาก ば</td></tr>
+<tr><td>きょう</td><td>kyou</td><td>วันนี้</td><td>きょ พิมพ์ kyo แล้วตามด้วย u เป็นเสียงยาว</td></tr>
+<tr><td>しゅくだい</td><td>shukudai</td><td>การบ้าน</td><td>しゅ พิมพ์ shu</td></tr>
+<tr><td>ちゃわん</td><td>chawan</td><td>ถ้วยข้าว</td><td>ちゃ พิมพ์ cha</td></tr>
+<tr><td>にほんご</td><td>nihongo</td><td>ภาษาญี่ปุ่น</td><td>ご พิมพ์ go มีจุดสองจุดบน こ</td></tr>
+<tr><td>りゅうがく</td><td>ryuugaku</td><td>เรียนต่อต่างประเทศ</td><td>りゅう พิมพ์ ryuu เสียงยาวต้องมี u ปิด</td></tr>
+</tbody></table></section>
+<aside><p>[PR] หนังสือเรียนคานะและภาษาญี่ปุ่นจาก B2S</p><p>ถ้าอ่านคานะยังช้า หนังสือฝึกตัวอักษรที่มีแบบฝึกเขียนและอ่านจะช่วยให้จำรูปตัวได้แม่นกว่าการฝึกพิมพ์อย่างเดียว เพราะตาต้องจำรูปก่อนนิ้วจึงจะพิมพ์ได้เร็ว</p><p><a href="https://invl.me/clodoh1" rel="sponsored nofollow">ดูหนังสือภาษาญี่ปุ่นที่ B2S</a></p></aside>
+<section id="katakana"><h2>คาตาคานะในคำทับศัพท์ที่เจอทุกวัน</h2><p>ชื่อประเทศ เมือง และของใช้สมัยใหม่เขียนด้วยคาตาคานะ เสียงยาวใช้ขีด ー แทนการพิมพ์สระซ้ำแบบฮิรางานะ</p><table><thead><tr><th>รายการ / ภาษาญี่ปุ่น</th><th>คำอ่านหรือขอบเขต</th><th>ภาษาไทย / สิ่งที่ทำได้</th><th>จุดที่ต้องระวังเฉพาะรายการนี้</th></tr></thead><tbody><tr><td>コーヒー</td><td>ko-hi-</td><td>กาแฟ</td><td>เสียงยาวคาตาคานะใช้ขีด ー พิมพ์เครื่องหมายลบ</td></tr>
+<tr><td>パン</td><td>pan</td><td>ขนมปัง</td><td>คำทับศัพท์สั้น ๆ ก็ใช้คาตาคานะ</td></tr>
+<tr><td>ホテル</td><td>hoteru</td><td>โรงแรม</td><td>เสียง ล ท้ายคำต่างประเทศกลายเป็น ル</td></tr>
+<tr><td>タクシー</td><td>takushi-</td><td>แท็กซี่</td><td>シー เสียงยาวท้ายคำอย่าลืมขีด</td></tr>
+<tr><td>バス</td><td>basu</td><td>รถบัส</td><td>เสียง ส ปิดท้ายเติม ウ เป็น ス</td></tr>
+<tr><td>テレビ</td><td>terebi</td><td>โทรทัศน์</td><td>คำย่อจาก television ใช้คาตาคานะทั้งคำ</td></tr>
+<tr><td>エアコン</td><td>eakon</td><td>เครื่องปรับอากาศ</td><td>คำย่ออังกฤษในญี่ปุ่น ไม่ได้ใช้คำเต็ม</td></tr>
+<tr><td>スマホ</td><td>sumaho</td><td>สมาร์ตโฟน</td><td>ย่อจาก smartphone คนญี่ปุ่นใช้คำนี้ในชีวิตประจำวัน</td></tr>
+<tr><td>パソコン</td><td>pasokon</td><td>คอมพิวเตอร์ส่วนบุคคล</td><td>ย่อจาก personal computer</td></tr>
+<tr><td>コンビニ</td><td>konbini</td><td>ร้านสะดวกซื้อ</td><td>ย่อจาก convenience store</td></tr>
+<tr><td>レストラン</td><td>resutoran</td><td>ร้านอาหาร</td><td>เสียง รัน ท้ายคำพิมพ์ ran</td></tr>
+<tr><td>メニュー</td><td>menyu-</td><td>เมนู</td><td>ニュ เป็นเสียงเดียว พิมพ์ nyu</td></tr>
+<tr><td>チケット</td><td>chiketto</td><td>ตั๋ว</td><td>っ ตัวเล็กหน้า ト พิมพ์ tto</td></tr>
+<tr><td>パスポート</td><td>pasupo-to</td><td>หนังสือเดินทาง</td><td>มีทั้ง っ และเสียงยาวในคำเดียว</td></tr>
+<tr><td>ビザ</td><td>biza</td><td>วีซ่า</td><td>เสียง วี กลายเป็น ビ ในคำนี้</td></tr>
+<tr><td>タイ</td><td>tai</td><td>ประเทศไทย</td><td>ชื่อประเทศใช้คาตาคานะ</td></tr>
+<tr><td>バンコク</td><td>bankoku</td><td>กรุงเทพฯ</td><td>ん หน้า k ออกเสียง ง</td></tr>
+<tr><td>アユタヤ</td><td>ayutaya</td><td>อยุธยา</td><td>ชื่อเมืองไทยเขียนทับศัพท์ตามเสียงญี่ปุ่น</td></tr>
+<tr><td>チェンマイ</td><td>chenmai</td><td>เชียงใหม่</td><td>チェ พิมพ์ che เป็นเสียงผสม</td></tr>
+<tr><td>プーケット</td><td>pu-ketto</td><td>ภูเก็ต</td><td>เสียงยาวต้นคำและ っ หน้า ト</td></tr>
+</tbody></table></section>
+<section id="special"><h2>ตัวเล็ก เสียงยาว และตัวปิดพยางค์ ん</h2><p>สี่จุดนี้คือสาเหตุหลักที่พิมพ์แล้วได้คำผิด ทั้งที่ออกเสียงถูก ให้ฝึกเป็นคำจริงทีละคำจนนิ้วจำได้เอง</p><table><thead><tr><th>รายการ / ภาษาญี่ปุ่น</th><th>คำอ่านหรือขอบเขต</th><th>ภาษาไทย / สิ่งที่ทำได้</th><th>จุดที่ต้องระวังเฉพาะรายการนี้</th></tr></thead><tbody><tr><td>きって</td><td>kitte</td><td>แสตมป์</td><td>っ ตัวเล็ก พิมพ์ตัวอักษรตัวถัดไปซ้ำสองครั้ง</td></tr>
+<tr><td>ちょっと</td><td>chotto</td><td>นิดหน่อย</td><td>ちょ พิมพ์ cho แล้ว tt ตามด้วย o</td></tr>
+<tr><td>がっき</td><td>gakki</td><td>เครื่องดนตรี</td><td>kk ทำให้เกิด っ หน้า き</td></tr>
+<tr><td>しんぶん</td><td>shinbun</td><td>หนังสือพิมพ์</td><td>ん หน้า b พิมพ์ n ตัวเดียว</td></tr>
+<tr><td>こんにちは</td><td>konnichiha</td><td>สวัสดีตอนกลางวัน</td><td>は ท้ายประโยคพิมพ์ ha แม้เสียงเป็น วะ</td></tr>
+<tr><td>こんや</td><td>kon&#x27;ya</td><td>คืนนี้</td><td>ต้องใส่เครื่องหมาย &#x27; หลัง n ไม่งั้นกลายเป็น こにゃ</td></tr>
+<tr><td>かんい</td><td>kan&#x27;i</td><td>ง่าย</td><td>ん หน้าสระต้องแยกด้วย &#x27; หรือ nn</td></tr>
+<tr><td>とうきょう</td><td>toukyou</td><td>โตเกียว</td><td>เสียงยาว โอ พิมพ์ ou ไม่ใช่ oo ในคำนี้</td></tr>
+<tr><td>おねえさん</td><td>oneesan</td><td>พี่สาว</td><td>เสียงยาว เอ พิมพ์ ee ตามตัวสะกดจริง</td></tr>
+<tr><td>せんせい</td><td>sensei</td><td>ครู</td><td>ท้ายคำ せい พิมพ์ sei แม้เสียงยาวเป็น เซ</td></tr>
+<tr><td>おかあさん</td><td>okaasan</td><td>แม่</td><td>เสียงยาว อา พิมพ์ aa</td></tr>
+<tr><td>ゆうき</td><td>yuuki</td><td>ความกล้า</td><td>เสียงยาว อู พิมพ์ uu</td></tr>
+</tbody></table></section>
+<section id="punct"><h2>คำช่วยที่พิมพ์ไม่ตรงเสียงและเครื่องหมายญี่ปุ่น</h2><p>คำช่วยสามตัวพิมพ์ตามตัวสะกดเดิม ไม่ใช่ตามเสียงที่ได้ยิน ส่วนเครื่องหมายวรรคตอนญี่ปุ่นพิมพ์จากแป้นอังกฤษในโหมดญี่ปุ่น</p><table><thead><tr><th>รายการ / ภาษาญี่ปุ่น</th><th>คำอ่านหรือขอบเขต</th><th>ภาษาไทย / สิ่งที่ทำได้</th><th>จุดที่ต้องระวังเฉพาะรายการนี้</th></tr></thead><tbody><tr><td>は (คำช่วย)</td><td>ha</td><td>วะ</td><td>พิมพ์ตามตัวสะกด ไม่ใช่ตามเสียง</td></tr>
+<tr><td>を (คำช่วย)</td><td>wo</td><td>โอะ</td><td>พิมพ์ wo เสมอเมื่อเป็นคำช่วยกรรม</td></tr>
+<tr><td>へ (คำช่วย)</td><td>he</td><td>เอะ</td><td>พิมพ์ he เมื่อชี้ทิศทาง</td></tr>
+<tr><td>、</td><td>เครื่องหมายจุลภาคญี่ปุ่น</td><td>,</td><td>พิมพ์จุลภาคในโหมดญี่ปุ่นจะได้ 、</td></tr>
+<tr><td>。</td><td>เครื่องหมายจบประโยค</td><td>.</td><td>พิมพ์จุดในโหมดญี่ปุ่นจะได้ 。</td></tr>
+<tr><td>「」</td><td>วงเล็บคำพูด</td><td>[ ]</td><td>พิมพ์วงเล็บเหลี่ยมในโหมดญี่ปุ่น</td></tr>
+<tr><td>・</td><td>จุดคั่นกลาง</td><td>/</td><td>ใช้คั่นคำทับศัพท์หรือรายการ</td></tr>
+<tr><td>ー</td><td>ขีดเสียงยาวคาตาคานะ</td><td>-</td><td>พิมพ์เครื่องหมายลบหลังคาตาคานะ</td></tr>
+<tr><td>ぁ</td><td>อะตัวเล็ก</td><td>xa หรือ la</td><td>ใส่ x หรือ l นำหน้าเพื่อบังคับตัวเล็ก</td></tr>
+<tr><td>っ (เดี่ยว)</td><td>ซึตัวเล็ก</td><td>xtu หรือ ltu</td><td>ใช้เมื่อต้องการ っ โดยไม่มีตัวตาม</td></tr>
+<tr><td>ゃ</td><td>ยะตัวเล็ก</td><td>xya หรือ lya</td><td>บังคับตัวเล็กแยกจากเสียงผสม</td></tr>
+<tr><td>ふぁ</td><td>ฟา</td><td>fa</td><td>เสียงผสมสำหรับคำทับศัพท์</td></tr>
+</tbody></table></section>
+<section id="device"><h2>ตั้งค่าแป้นพิมพ์ญี่ปุ่นบนอุปกรณ์ของคุณ</h2><p>ทำครั้งเดียวแล้วใช้ได้ตลอด เลือกโรมันจิเป็นวิธีพิมพ์หลักก่อน ส่วนแป้นฟลิกบนมือถือค่อยฝึกทีหลังเมื่ออ่านคานะคล่องแล้ว</p><table><thead><tr><th>รายการ / ภาษาญี่ปุ่น</th><th>คำอ่านหรือขอบเขต</th><th>ภาษาไทย / สิ่งที่ทำได้</th><th>จุดที่ต้องระวังเฉพาะรายการนี้</th></tr></thead><tbody><tr><td>Windows: เพิ่มภาษาญี่ปุ่น</td><td>Settings → Time &amp; language → Language</td><td>ติดตั้ง Microsoft IME</td><td>สลับแป้นด้วย Windows + Space</td></tr>
+<tr><td>Windows: สลับฮิรางานะกับตัวอักษร</td><td>Alt + ` หรือปุ่ม 半角/全角</td><td>เปลี่ยนโหมดพิมพ์</td><td>พิมพ์โรมันจิแล้วกด Space เพื่อแปลงเป็นคันจิ</td></tr>
+<tr><td>Mac: เพิ่มแหล่งป้อนข้อมูล</td><td>System Settings → Keyboard → Text Input</td><td>เลือก Japanese — Romaji</td><td>สลับด้วย Control + Space หรือปุ่ม Globe</td></tr>
+<tr><td>Mac: แปลงเป็นคาตาคานะ</td><td>Control + K</td><td>เปลี่ยนข้อความที่พิมพ์เป็นคาตาคานะ</td><td>ใช้กับคำทับศัพท์โดยไม่ต้องสลับโหมดก่อนพิมพ์</td></tr>
+<tr><td>iPhone: เพิ่มแป้นพิมพ์ญี่ปุ่น</td><td>Settings → General → Keyboard</td><td>เลือก Romaji สำหรับแป้น QWERTY</td><td>แบบ Kana เป็นแป้นฟลิกสิบสองปุ่มที่คนญี่ปุ่นใช้บนมือถือ</td></tr>
+<tr><td>Android: Gboard ภาษาญี่ปุ่น</td><td>Settings → Languages → Add keyboard</td><td>เลือก QWERTY สำหรับโรมันจิ</td><td>แบบ 12-key คือฟลิกอินพุต ฝึกทีหลังได้ ไม่จำเป็นสำหรับผู้เริ่มต้น</td></tr>
+<tr><td>แปลงคันจิด้วย Space</td><td>nihongo → にほんご → 日本語</td><td>กด Space เลือกตัวเลือก แล้ว Enter ยืนยัน</td><td>กด Space ซ้ำเพื่อเลื่อนตัวเลือกถัดไป Esc ยกเลิกการแปลง</td></tr>
+<tr><td>F7 แปลงเป็นคาตาคานะ (Windows)</td><td>พิมพ์คำแล้วกด F7</td><td>ได้คาตาคานะทั้งคำ</td><td>F6 คือฮิรางานะ F10 คือโรมันจิครึ่งความกว้าง</td></tr>
+</tbody></table></section>
+<section id="drill"><h2>ประโยคฝึกพิมพ์สิบสองประโยคที่ใช้ได้จริง</h2><p>พิมพ์ประโยคเหล่านี้ซ้ำจนไม่ต้องมองตาราง เป้าหมายไม่ใช่ความเร็ว แต่คือพิมพ์ถูกโดยไม่หยุดคิดเรื่องตัวอักษร</p><table><thead><tr><th>รายการ / ภาษาญี่ปุ่น</th><th>คำอ่านหรือขอบเขต</th><th>ภาษาไทย / สิ่งที่ทำได้</th><th>จุดที่ต้องระวังเฉพาะรายการนี้</th></tr></thead><tbody><tr><td>ありがとうございます</td><td>arigatou gozaimasu</td><td>ขอบคุณมาก</td><td>เสียงยาว โอ ใน とう พิมพ์ ou</td></tr>
+<tr><td>すみません</td><td>sumimasen</td><td>ขอโทษ / ขอถามหน่อย</td><td>ん ท้ายคำพิมพ์ n</td></tr>
+<tr><td>おはようございます</td><td>ohayou gozaimasu</td><td>สวัสดีตอนเช้า (สุภาพ)</td><td>は พิมพ์ ha แม้เสียงเป็น วะ</td></tr>
+<tr><td>わたしは タイじんです</td><td>watashi ha taijin desu</td><td>ฉันเป็นคนไทย</td><td>は คำช่วยพิมพ์ ha</td></tr>
+<tr><td>にほんごを べんきょうしています</td><td>nihongo wo benkyou shiteimasu</td><td>กำลังเรียนภาษาญี่ปุ่น</td><td>を พิมพ์ wo และ きょう พิมพ์ kyou</td></tr>
+<tr><td>えきは どこですか</td><td>eki ha doko desuka</td><td>สถานีอยู่ที่ไหน</td><td>か ท้ายคำถามไม่ต้องใส่เครื่องหมายคำถามในภาษาเขียนทางการ</td></tr>
+<tr><td>いくらですか</td><td>ikura desuka</td><td>ราคาเท่าไหร่</td><td>ประโยคสั้นที่ใช้ในร้านได้ทันที</td></tr>
+<tr><td>もういちど おねがいします</td><td>mouichido onegaishimasu</td><td>ขออีกครั้งครับ/ค่ะ</td><td>もう พิมพ์ mou เสียงยาว</td></tr>
+<tr><td>ゆっくり はなしてください</td><td>yukkuri hanashite kudasai</td><td>กรุณาพูดช้า ๆ</td><td>ゆっくり มี っ พิมพ์ kk</td></tr>
+<tr><td>トイレは どこですか</td><td>toire ha doko desuka</td><td>ห้องน้ำอยู่ที่ไหน</td><td>トイレ เป็นคาตาคานะ พิมพ์ toire แล้วแปลง</td></tr>
+<tr><td>しゃしんを とってもいいですか</td><td>shashin wo totte mo ii desuka</td><td>ถ่ายรูปได้ไหม</td><td>とっても มี っ พิมพ์ tte</td></tr>
+<tr><td>きょうは ありがとうございました</td><td>kyou ha arigatou gozaimashita</td><td>วันนี้ขอบคุณมาก</td><td>รูปอดีตสุภาพ ございました พิมพ์ gozaimashita</td></tr>
+</tbody></table></section>
+
+<aside><p>[PR] คอร์สภาษาญี่ปุ่นสำหรับผู้เริ่มต้นบน Udemy</p><p>เมื่อพิมพ์คานะได้แล้ว ขั้นต่อไปคือประโยคพื้นฐาน คอร์สวิดีโอสำหรับผู้เริ่มต้นจะพาไล่ไวยากรณ์ตามลำดับแทนการเก็บประโยคฝึกพิมพ์แบบกระจัดกระจาย</p><p><a href="https://invl.me/clodou8" rel="sponsored nofollow">ดูคอร์สภาษาญี่ปุ่นบน Udemy</a></p></aside>
+<section><h2>อ่านต่อในเรื่องที่เชื่อมกัน</h2><ul><li>พิมพ์คานะคล่องแล้ว จะสอบ JLPT ระดับไหนต่อ ดูแผนที่รวมที่นี่ <a href="https://jlpt.yui-yuto.com/study">แผนที่ JLPT N5 ถึง N1</a></li><li>มีเวลาสามเดือนก่อนสอบ N5 ใช้ตารางรายสัปดาห์นี้ต่อได้เลย <a href="https://nihongo-typing-th.yui-yuto.com/th/japanese-vocabulary-n5-n4-exam-prep">แผนเรียน 3 เดือนสำหรับ JLPT N5</a></li><li>คันจิชุดแรกที่ควรพิมพ์ให้คล่องพร้อมคำจริง <a href="https://yui-yuto.com/th/jlpt-n5-kanji-must-know">คันจิ N5 ที่ต้องรู้</a></li></ul></section>
+<section id="faq"><h2>คำถามที่คนเรียนถามบ่อย</h2><h3>ต้องซื้อคีย์บอร์ดญี่ปุ่นไหม</h3><p>ไม่ต้อง แป้นพิมพ์อังกฤษธรรมดากับระบบ IME ของเครื่องก็พิมพ์ได้ครบ ทั้งฮิรางานะ คาตาคานะ และคันจิ คีย์บอร์ดญี่ปุ่นมีตัวคานะพิมพ์บนปุ่มสำหรับวิธีพิมพ์แบบคานะอินพุต ซึ่งเป็นอีกวิธีหนึ่งที่ผู้เริ่มต้นไม่จำเป็นต้องเรียนก่อน</p><h3>พิมพ์ shi กับ si ต่างกันไหม</h3><p>ทั้งสองแบบให้ し เหมือนกันในระบบ IME ส่วนใหญ่ เช่นเดียวกับ chi/ti และ tsu/tu แต่โรมันจิแบบเฮปเบิร์น (shi, chi, tsu, fu, ji) เป็นแบบที่หนังสือเรียนใช้กันทั่วไป ฝึกแบบเดียวให้สม่ำเสมอจะจำเร็วกว่า</p><h3>ทำไมพิมพ์ konnichiwa แล้วไม่ได้ こんにちは</h3><p>เพราะตัวสุดท้ายคือคำช่วย は ซึ่งพิมพ์ว่า ha ตามตัวสะกด แม้เสียงจะเป็น วะ ต้องพิมพ์ konnichiha เช่นเดียวกับคำช่วย を พิมพ์ wo และ へ พิมพ์ he</p><h3>พิมพ์คันจิอย่างไร</h3><p>พิมพ์เสียงของคำด้วยโรมันจิให้กลายเป็นฮิรางานะก่อน เช่น nihongo ได้ にほんご แล้วกด Space เพื่อเปิดตัวเลือกคันจิ เลือก 日本語 แล้วกด Enter ยืนยัน ถ้าเลือกผิดกด Esc เพื่อกลับไปแก้</p></section>
+<p>หมายเหตุ: ชื่อเมนูการตั้งค่าอาจต่างกันเล็กน้อยตามรุ่นของระบบปฏิบัติการ หลักการเดียวกันคือเพิ่มภาษาญี่ปุ่นเป็นแหล่งป้อนข้อมูลและเลือกวิธีพิมพ์แบบโรมันจิ</p>
+</article></main>
+<footer>
+            <p>&copy; 2026 YUI & YUTO เซนเซ. <a href="/">กลับหน้าหลัก</a> | <a
+                    href="japanese-text-learning">รวมคอร์สทั้งหมด</a></p>
+        </footer>
+<script data-affiliate-tracking-20261212="1">(function(){if(window.__affTrack20261212)return;window.__affTrack20261212=1;var M={\'clodoh1\':\'b2s\',\'clodoh5\':\'b2s\',\'clodohd\':\'traveloka-esim\',\'clodoha\':\'traveloka-hotel\',\'clodoty\':\'kkday\',\'clodou2\':\'airalo\',\'clodou8\':\'udemy\'};function info(a){var h=a.href||\'\';var offer=null;if(h.indexOf(\'invl.me/\')>-1){var code=h.split(\'invl.me/\')[1].split(/[?#/]/)[0];offer=M[code]||(\'involve-\'+code);}else if(h.indexOf(\'px.a8.net\')>-1){var box=a.closest?a.closest(\'[data-a8-20261212]\'):null;if(box){offer=box.getAttribute(\'data-a8-20261212\');}else{var m=h.match(/a8mat=([^&]+)/);offer=m?(\'a8:\'+decodeURIComponent(m[1])):\'a8\';}}else{return null;}var placement=\'inline\';var mid=a.closest?a.closest(\'[data-involve-mid-20261212]\'):null;if(mid){placement=\'mid\';offer=mid.getAttribute(\'data-involve-mid-20261212\')||offer;}else if(a.closest&&a.closest(\'aside[data-involve-20261212],aside[data-involve3-20261212],aside[data-a8-20261212]\')){placement=\'end\';}return{offer:offer,placement:placement,url:h};}function annotate(){var as=document.querySelectorAll(\'a[href*="invl.me/"],a[href*="px.a8.net"]\');for(var i=0;i<as.length;i++){var n=info(as[i]);if(n){as[i].setAttribute(\'data-affiliate-offer\',n.offer);as[i].setAttribute(\'data-affiliate-placement\',n.placement);}}}if(document.readyState===\'loading\'){document.addEventListener(\'DOMContentLoaded\',annotate);}else{annotate();}document.addEventListener(\'click\',function(e){var a=e.target&&e.target.closest?e.target.closest(\'a[href]\'):null;if(!a)return;var n=info(a);if(!n)return;a.setAttribute(\'data-affiliate-offer\',n.offer);a.setAttribute(\'data-affiliate-placement\',n.placement);window.__affiliateClicks=window.__affiliateClicks||[];window.__affiliateClicks.push({offer:n.offer,placement:n.placement,page:location.pathname});if(typeof window.gtag===\'function\'){window.gtag(\'event\',\'affiliate_click\',{affiliate_offer:n.offer,affiliate_placement:n.placement,page_path:location.pathname,link_url:n.url,transport_type:\'beacon\'});}else if(window.dataLayer){window.dataLayer.push({event:\'affiliate_click\',affiliate_offer:n.offer,affiliate_placement:n.placement,page_path:location.pathname,link_url:n.url});}},true);})();</script>
+</body>
+</html>
